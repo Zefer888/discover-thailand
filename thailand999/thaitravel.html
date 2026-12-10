@@ -1,0 +1,1307 @@
+<!DOCTYPE html><html lang="th" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ค้นพบประเทศไทย – ดินแดนแห่งรอยยิ้ม</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="27b3e04e9b5a329e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gold-accent': '#C59B27',
+        'gold-surface': '#FFEFD7',
+        'on-gold-surface': '#271900',
+        'light-primary': '#03153D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B2A52',
+        'light-on-primary-container': '#8492C0',
+        'light-secondary': '#B3253A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FF5E6D',
+        'light-on-secondary-container': '#640016',
+        'light-tertiary': '#221500',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#3C2900',
+        'light-on-tertiary-container': '#BD8B13',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#F9F9FF',
+        'light-on-background': '#171C25',
+        'light-surface': '#F9F9FF',
+        'light-surface-dim': '#D6DAE7',
+        'light-surface-bright': '#F9F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F3FF',
+        'light-surface-container': '#EAEDFB',
+        'light-surface-container-high': '#E5E8F5',
+        'light-surface-container-highest': '#DFE2EF',
+        'light-on-surface': '#171C25',
+        'light-surface-variant': '#E2E2EC',
+        'light-on-surface-variant': '#45464E',
+        'light-outline': '#75767F',
+        'light-outline-variant': '#C5C6CF',
+        'light-inverse-surface': '#2C303A',
+        'light-inverse-on-surface': '#EDF0FE',
+        'light-inverse-primary': '#B7C5F6',
+        'dark-primary': '#B7C5F6',
+        'dark-on-primary': '#202F57',
+        'dark-primary-container': '#1B2A52',
+        'dark-on-primary-container': '#8492C0',
+        'dark-secondary': '#FFB3B4',
+        'dark-on-secondary': '#680017',
+        'dark-secondary-container': '#950727',
+        'dark-on-secondary-container': '#FF9DA1',
+        'dark-tertiary': '#F7BD48',
+        'dark-on-tertiary': '#412D00',
+        'dark-tertiary-container': '#3C2900',
+        'dark-on-tertiary-container': '#BD8B13',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#0F131C',
+        'dark-on-background': '#DFE2EF',
+        'dark-surface': '#0F131C',
+        'dark-surface-dim': '#0F131C',
+        'dark-surface-bright': '#353943',
+        'dark-surface-container-lowest': '#0A0E17',
+        'dark-surface-container-low': '#171C25',
+        'dark-surface-container': '#1B2029',
+        'dark-surface-container-high': '#262A34',
+        'dark-surface-container-highest': '#31353F',
+        'dark-on-surface': '#DFE2EF',
+        'dark-surface-variant': '#45464E',
+        'dark-on-surface-variant': '#C5C6CF',
+        'dark-outline': '#8F9099',
+        'dark-outline-variant': '#45464E',
+        'dark-inverse-surface': '#DFE2EF',
+        'dark-inverse-on-surface': '#2C303A',
+        'dark-inverse-primary': '#4F5D88',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Red Hat Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '260ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;family=Raleway:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    html[lang="th"] body {
+      font-family: "Raleway", "Noto Sans Thai", sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary selection:text-light-on-secondary">
+
+  <!-- Top Thai Flag Hairline Accent -->
+  <div class="w-full h-1.5 grid grid-cols-6" aria-hidden="true">
+    <div class="bg-light-secondary"></div>
+    <div class="bg-light-surface-container-lowest"></div>
+    <div class="col-span-2 bg-light-primary"></div>
+    <div class="bg-light-surface-container-lowest"></div>
+    <div class="bg-light-secondary"></div>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+      <a href="#top" class="flex items-center gap-gutter-sm shrink-0 group focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold-accent rounded">
+        <div class="w-8 h-6 rounded-sm overflow-hidden border border-light-outline-variant grid grid-rows-6 shrink-0" aria-hidden="true">
+          <div class="bg-light-secondary"></div>
+          <div class="bg-light-surface-container-lowest"></div>
+          <div class="row-span-2 bg-light-primary"></div>
+          <div class="bg-light-surface-container-lowest"></div>
+          <div class="bg-light-secondary"></div>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-light-primary leading-none group-hover:text-light-secondary transition-colors" data-i18n="brandTitle">ค้นพบประเทศไทย</span>
+          <span class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider" data-i18n="brandSub">สยามเมืองยิ้ม</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="#history" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors" data-i18n="navHistory">ประวัติศาสตร์</a>
+        <a href="#culture" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors" data-i18n="navCulture">วัฒนธรรม</a>
+        <a href="#products" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors" data-i18n="navProducts">สินค้าไทย</a>
+        <a href="#destinations" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors" data-i18n="navDestinations">สถานที่ท่องเที่ยว</a>
+        <a href="#food" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors" data-i18n="navFood">อาหารไทย</a>
+        <a href="#about" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors" data-i18n="navAbout">ข้อมูลประเทศ</a>
+      </nav>
+
+      <!-- Utility Controls: Search Jump & Language Switcher -->
+      <div class="flex items-center gap-gutter-sm">
+        <a href="#explorer-search" class="hidden sm:inline-flex items-center gap-1 px-gutter-md py-2 rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface hover:border-light-primary transition-colors">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+          <span class="font-label text-label-md" data-i18n="navSearch">ค้นหา</span>
+        </a>
+
+        <div class="inline-flex rounded border border-light-outline-variant overflow-hidden" role="group" aria-label="Language selection">
+          <button type="button" id="lang-en" onclick="setLanguage(&#39;en&#39;)" class="px-gutter-sm py-1.5 font-label text-label-md bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low transition-colors">EN</button>
+          <button type="button" id="lang-th" onclick="setLanguage(&#39;th&#39;)" class="px-gutter-sm py-1.5 font-label text-label-md bg-light-primary text-light-on-primary transition-colors">TH</button>
+        </div>
+
+        <button type="button" id="mobile-menu-btn" onclick="toggleMobileMenu()" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant text-light-on-surface" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav id="mobile-menu" class="hidden lg:hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-md">
+      <div class="grid grid-cols-2 gap-gutter-sm">
+        <a href="#history" onclick="toggleMobileMenu()" class="px-gutter-sm py-2 rounded bg-light-surface-container-low font-body text-label-lg text-light-on-surface" data-i18n="navHistory">ประวัติศาสตร์</a>
+        <a href="#culture" onclick="toggleMobileMenu()" class="px-gutter-sm py-2 rounded bg-light-surface-container-low font-body text-label-lg text-light-on-surface" data-i18n="navCulture">วัฒนธรรม</a>
+        <a href="#products" onclick="toggleMobileMenu()" class="px-gutter-sm py-2 rounded bg-light-surface-container-low font-body text-label-lg text-light-on-surface" data-i18n="navProducts">สินค้าไทย</a>
+        <a href="#destinations" onclick="toggleMobileMenu()" class="px-gutter-sm py-2 rounded bg-light-surface-container-low font-body text-label-lg text-light-on-surface" data-i18n="navDestinations">สถานที่ท่องเที่ยว</a>
+        <a href="#food" onclick="toggleMobileMenu()" class="px-gutter-sm py-2 rounded bg-light-surface-container-low font-body text-label-lg text-light-on-surface" data-i18n="navFood">อาหารไทย</a>
+        <a href="#about" onclick="toggleMobileMenu()" class="px-gutter-sm py-2 rounded bg-light-surface-container-low font-body text-label-lg text-light-on-surface" data-i18n="navAbout">ข้อมูลประเทศ</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top" class="min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 2. HOMEPAGE HERO SECTION -->
+    <section class="relative bg-light-primary text-light-on-primary overflow-hidden border-b border-gold-accent">
+      <div class="absolute inset-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCCaNT919xxPxipFVi08Sqrt_5T0DnIgS2LuFMslLkjPsPnIxIJLUoqxkLTKQdd1mtsi95p2igGlkAoX-isOxKzzS52WwSTo63JeOW19jhXR8lBIxSln7gAdg_OzfTJJZoqJolyzyA84HR9faxvpJPrcUfL2wZxLXxbO-qicI6XbJ_xDalEmne6-uQe0047lit_jnO8GHkHMFz4DQH7gsp-Hhpe5lquE0oSzTGOzxwkhAzSBsIWHD1L-fHTWN8" alt="พระปรางค์วัดอรุณราชวรารามริมแม่น้ำเจ้าพระยา กรุงเทพมหานคร ยามค่ำ" class="w-full h-full object-cover opacity-40" data-stitch-original-src="64bfbb5473868c2e===../../images/hero_thailand_temple.jpg">
+        <div class="absolute inset-0 bg-gradient-to-r from-light-primary via-light-primary/85 to-light-primary/40"></div>
+      </div>
+
+      <div class="relative max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section lg:py-24 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end">
+        <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+          <div class="inline-flex items-center gap-gutter-sm self-start px-3 py-1 rounded-sm bg-light-secondary text-light-on-secondary border border-gold-accent">
+            <span class="font-label text-label-md uppercase tracking-widest" data-i18n="heroBadge">ราชอาณาจักรไทย • 13.7563° N, 100.5018° E</span>
+          </div>
+
+          <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-primary text-balance" data-i18n="heroTitle">
+            ค้นพบประเทศไทย – ดินแดนแห่งรอยยิ้ม
+          </h1>
+
+          <p class="font-body text-body-lg text-light-inverse-on-surface max-w-prose text-pretty" data-i18n="heroIntro">
+            ดินแดนที่ยอดเจดีย์สีทองบรรจบกับขุนเขาแห่งล้านนา ปราสาทหินโบราณ และทะเลอันดามันสีมรกต สำรวจประวัติศาสตร์ 800 ปี ศิลปหัตถกรรมพื้นบ้าน และอาหารไทยเลื่องชื่อได้ในคู่มือเดียว
+          </p>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+            <!-- COMPONENT: button-primary -->
+            <a href="#destinations" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 bg-light-secondary text-light-on-secondary rounded font-body border border-gold-accent transition-colors duration-state-change hover:bg-gold-surface hover:text-on-gold-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold-accent">
+              <span data-design-text-token="label-lg" class="text-label-lg" data-i18n="heroCta">สำรวจประเทศไทย</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+            </a>
+
+            <a href="#history" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-3.5 rounded border border-light-on-primary-container text-light-on-primary hover:bg-light-primary-container transition-colors">
+              <span class="font-body text-label-lg" data-i18n="heroSecondaryCta">อ่านไทม์ไลน์ประวัติศาสตร์</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Swiss-Grid Hero Spec Card -->
+        <div class="lg:col-span-4 bg-light-surface-container-lowest text-light-on-surface rounded-md border border-gold-accent p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+            <span class="font-label text-label-md text-light-secondary uppercase" data-i18n="specHeader">ข้อมูลสังเขปประเทศไทย</span>
+            <span class="font-label text-label-md text-light-on-surface-variant">77 จังหวัด</span>
+          </div>
+          <dl class="grid grid-cols-2 gap-gutter-md">
+            <div>
+              <dt class="font-label text-label-sm text-light-on-surface-variant uppercase" data-i18n="specCapitalLabel">เมืองหลวง</dt>
+              <dd class="font-title text-title-md text-light-primary" data-i18n="specCapitalVal">กรุงเทพมหานคร</dd>
+            </div>
+            <div>
+              <dt class="font-label text-label-sm text-light-on-surface-variant uppercase" data-i18n="specCurrencyLabel">สกุลเงิน</dt>
+              <dd class="font-title text-title-md text-light-primary tabular-nums">บาท (THB / ฿)</dd>
+            </div>
+            <div>
+              <dt class="font-label text-label-sm text-light-on-surface-variant uppercase" data-i18n="specRegionsLabel">ภูมิภาค</dt>
+              <dd class="font-title text-title-md text-light-primary">5 ภูมิภาค</dd>
+            </div>
+            <div>
+              <dt class="font-label text-label-sm text-light-on-surface-variant uppercase" data-i18n="specLanguageLabel">ภาษา</dt>
+              <dd class="font-title text-title-md text-light-primary">ภาษาไทย</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+
+      <!-- Featured Famous Thai Destinations Strip -->
+      <div class="relative bg-light-primary-container border-t border-light-on-primary-container/30">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-lg grid grid-cols-2 md:grid-cols-4 gap-gutter-md">
+          <a href="#destinations" onclick="selectRegion(&#39;north&#39;)" class="group flex items-center gap-gutter-md p-gutter-sm rounded hover:bg-light-primary transition-colors">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCfu_3qNFdGeHUiQ65dPTT-fvaqQbBQul0qz6x_hrXpnq8z8i_zk8yYzRao-EbWrdK3nGPCT3SsQd5xlX3SRgFs0ghsG4CNkOg1UhwypbYtudf3gduNF_sapwKLjVzJBca0Z0BJkEiWLb_52RXJ7DKYgI5KXw_u15gepdTjU7oQizfvZO8-ZWsCvBBXMNOSetZJzpwFuG_Qh06rGTcMeQCNfe81AlLq7nO-T7pqu5qawC_FKorCkS0f3g" alt="ดอยสุเทพ เชียงใหม่" class="w-14 h-14 rounded object-cover shrink-0 border border-gold-accent/60" data-stitch-original-src="27979754281d75a4===../../images/dest_chiang_mai.jpg">
+            <div class="min-w-0">
+              <span class="font-label text-label-sm text-gold-surface uppercase block">ภาคเหนือ</span>
+              <span class="font-headline text-title-md text-light-on-primary group-hover:text-gold-surface transition-colors block">เชียงใหม่</span>
+            </div>
+          </a>
+          <a href="#destinations" onclick="selectRegion(&#39;central&#39;)" class="group flex items-center gap-gutter-md p-gutter-sm rounded hover:bg-light-primary transition-colors">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBAjwYx76X-7brqnJyw0ffilYN_vNPpkZXpLaoMR64t--oktfMEpFJEtQUOvbkAUp7FJTBUewlO-oSpTLRWabiaBO6F7ipiDkhUUuqBNU5R3_rOkeTT-veM05yD6E6pq0kwX3gpm3iPIqK9LZrhZ9ZUNixjD8p9mWnwdJlOJthKO1x7nzGLS1FbBqUP3T4rXCJSq6Kn5_o-b0ZDF5Db9BxqVuDJZ_hC1ZCBOGwNscipjjXjsUbL_q7M" alt="อุทยานประวัติศาสตร์พระนครศรีอยุธยา" class="w-14 h-14 rounded object-cover shrink-0 border border-gold-accent/60" data-stitch-original-src="a7519bfc9e94ce16===../../images/dest_ayutthaya.jpg">
+            <div class="min-w-0">
+              <span class="font-label text-label-sm text-gold-surface uppercase block">ภาคกลาง</span>
+              <span class="font-headline text-title-md text-light-on-primary group-hover:text-gold-surface transition-colors block">พระนครศรีอยุธยา</span>
+            </div>
+          </a>
+          <a href="#destinations" onclick="selectRegion(&#39;south&#39;)" class="group flex items-center gap-gutter-md p-gutter-sm rounded hover:bg-light-primary transition-colors">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBBVUUD93VMzCZFytEzXLEuIiaFdghl5CGyXzumHERrJiQeneY7PfkJH_mJiuyjMspeXCN2VrCjFxh_KK6OLW1ezacR7wEZnXN1BEnj5YIkbNaSTCzqZXPWfx-nnAOP9rUzTGg-t_lJOXwWpyCxbKw7Pq85LRfzf_Gs0NX9skbLd4O7_SnVcoCiCq6nojdadTIBvYVQ1e1UkiQmyl8N_nmGgGfV6UCpzYUSrLqr0e44PNkP_-Bk3Uw" alt="อ่าวพังงา" class="w-14 h-14 rounded object-cover shrink-0 border border-gold-accent/60" data-stitch-original-src="35a60bc3e5896b28===../../images/dest_phang_nga.jpg">
+            <div class="min-w-0">
+              <span class="font-label text-label-sm text-gold-surface uppercase block">ภาคใต้</span>
+              <span class="font-headline text-title-md text-light-on-primary group-hover:text-gold-surface transition-colors block">อ่าวพังงา</span>
+            </div>
+          </a>
+          <a href="#destinations" onclick="selectRegion(&#39;east&#39;)" class="group flex items-center gap-gutter-md p-gutter-sm rounded hover:bg-light-primary transition-colors">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrATteKbdSfMg_fbfZxyG9GAETs7pDmskPS1Jz0uNCdBeEpZrzYAAwhBP7uYYoqHW5NNPUgcE-hH0SFlwYL9Cjesif0e6_cVMahjARi4hIjV-OvS4oOTe2CaCwzpQAQK7_M8nwiOqhowzAICcXa0F1Rr7hx2LQ1PNfdnDtyUnSI2QPLn1lwB3SwDScxVlnh3WRJ7RVrrxWiv-6mgVRWJX1tMlfBBkrVDLDOeS3-izqXQRQkc0sudWk8s" alt="เกาะช้าง" class="w-14 h-14 rounded object-cover shrink-0 border border-gold-accent/60" data-stitch-original-src="6b4f38013ef9da2b===../../images/dest_koh_chang.jpg">
+            <div class="min-w-0">
+              <span class="font-label text-label-sm text-gold-surface uppercase block">ภาคตะวันออก</span>
+              <span class="font-headline text-title-md text-light-on-primary group-hover:text-gold-surface transition-colors block">เกาะช้าง</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. HISTORY OF THAILAND -->
+    <section id="history" class="py-section border-b border-light-outline-variant bg-light-surface-container-lowest">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end mb-gutter-xl pb-gutter-lg border-b border-light-outline-variant">
+          <div class="lg:col-span-7">
+            <span class="font-label text-label-md text-light-secondary uppercase tracking-wider block mb-2" data-i18n="secHistoryTag">01 / พงศาวดารไทย</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary" data-i18n="secHistoryTitle">ประวัติศาสตร์ไทย: จากอาณาจักรโบราณสู่ชาติสมัยใหม่</h2>
+          </div>
+          <p class="lg:col-span-5 font-body text-body-md text-light-on-surface-variant text-pretty" data-i18n="secHistorySub">
+            เลือกชมแต่ละยุคสมัยเพื่อสำรวจพัฒนาการของชนชาติไท ราชธานีทั้งสี่แห่ง และการทูตอันชาญฉลาดที่รักษาเอกราชของไทยไว้อย่างมั่นคง
+          </p>
+        </div>
+
+        <!-- Interactive Era Selector + Structured Historical Specification Block -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-sm" role="tablist" aria-label="ยุคสมัยประวัติศาสตร์ไทย">
+            <button type="button" onclick="selectEra(&#39;origins&#39;)" data-era-btn="origins" role="tab" aria-selected="true" class="text-left p-gutter-md rounded border border-light-primary bg-light-primary text-light-on-primary transition-colors">
+              <span class="font-label text-label-sm uppercase block opacity-85">ก่อน พ.ศ. 1781 • อารยธรรมยุคแรกเริ่ม</span>
+              <span class="font-headline text-title-lg block">ต้นกำเนิดและประวัติศาสตร์ยุคแรก</span>
+            </button>
+            <button type="button" onclick="selectEra(&#39;sukhothai&#39;)" data-era-btn="sukhothai" role="tab" aria-selected="false" class="text-left p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface hover:border-light-primary transition-colors">
+              <span class="font-label text-label-sm text-light-secondary uppercase block">พ.ศ. 1781 – 1981 • ราชธานีแห่งแรก</span>
+              <span class="font-headline text-title-lg block">อาณาจักรสุโขทัย</span>
+            </button>
+            <button type="button" onclick="selectEra(&#39;ayutthaya&#39;)" data-era-btn="ayutthaya" role="tab" aria-selected="false" class="text-left p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface hover:border-light-primary transition-colors">
+              <span class="font-label text-label-sm text-light-secondary uppercase block">พ.ศ. 1893 – 2310 • ยุคทองแห่งการค้า</span>
+              <span class="font-headline text-title-lg block">อาณาจักรอยุธยา</span>
+            </button>
+            <button type="button" onclick="selectEra(&#39;thonburi&#39;)" data-era-btn="thonburi" role="tab" aria-selected="false" class="text-left p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface hover:border-light-primary transition-colors">
+              <span class="font-label text-label-sm text-light-secondary uppercase block">พ.ศ. 2310 – 2325 • การกอบกู้เอกราช</span>
+              <span class="font-headline text-title-lg block">อาณาจักรธนบุรี</span>
+            </button>
+            <button type="button" onclick="selectEra(&#39;rattanakosin&#39;)" data-era-btn="rattanakosin" role="tab" aria-selected="false" class="text-left p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface hover:border-light-primary transition-colors">
+              <span class="font-label text-label-sm text-light-secondary uppercase block">พ.ศ. 2325 – ปัจจุบัน • ราชวงศ์จักรี</span>
+              <span class="font-headline text-title-lg block">กรุงรัตนโกสินทร์และไทยยุคใหม่</span>
+            </button>
+          </div>
+
+          <div class="lg:col-span-7 bg-light-surface-container-low border border-light-outline-variant rounded-md overflow-hidden">
+            <div class="aspect-video w-full overflow-hidden bg-light-surface-container">
+              <img id="era-image" src="https://lh3.googleusercontent.com/aida/ALJJyrB1y5f08NWFZ9qaScv8Enm1qT4Ip6LGxM9cZpyLReKAwRMm0namY7NHm4UQnWrwaRkXi9MEUc1gk1AnjRl1zNdQg4pvo7UIfYUNYT17ouLkkHPvx9REpLmzrkxhAh_45FI9vpLsEJXbOF83vKmMvvYSCCQsfcrrN058A2Jyq8YHju-JdlqEm0QVj-vONzrpvRGyio5DHdgqZ2XTDGaJcCYODLc9cUzppdfa-ZBOsiNLCg5dhkqzVT0QJJVfbPgV" alt="ปราสาทหินโบราณในประเทศไทย" class="w-full h-full object-cover" data-stitch-original-src="78302ccb1c834cbe===../../images/dest_isan_phanom_rung.jpg">
+            </div>
+            <div class="p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm border-b border-light-outline-variant pb-gutter-sm">
+                <span id="era-period" class="font-label text-label-md text-light-secondary uppercase">ก่อน พ.ศ. 1781 • ทวารวดี ศรีวิชัย และขอม</span>
+                <span id="era-capital" class="font-label text-label-md text-light-primary">ศูนย์กลาง: บ้านเชียง / นครปฐม</span>
+              </div>
+              <h3 id="era-title" class="font-headline text-headline-md text-light-primary">ต้นกำเนิดและประวัติศาสตร์ยุคแรกของไทย</h3>
+              <p id="era-desc" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                หลักฐานทางโบราณคดีที่บ้านเชียงสะท้อนชุมชนยุคสำริดที่มีอายุกว่า 4,000 ปี ก่อนการรวมตัวเป็นรัฐไท ลุ่มน้ำเจ้าพระยาเคยรุ่งเรืองด้วยวัฒนธรรมทวารวดีของชาวมอญ อิทธิพลทางทะเลของอาณาจักรศรีวิชัยในภาคใต้ และศิลปะขอมในภาคตะวันออกเฉียงเหนือ
+              </p>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+                <div>
+                  <span class="font-label text-label-sm text-light-on-surface-variant uppercase block mb-1">เหตุการณ์สำคัญ</span>
+                  <p id="era-milestone" class="font-body text-body-sm text-light-on-surface font-medium">การรับพระพุทธศาสนาเถรวาทและระบบรัฐศาสตร์ตามเส้นทางการค้าโบราณ</p>
+                </div>
+                <div>
+                  <span class="font-label text-label-sm text-light-on-surface-variant uppercase block mb-1">มรดกทางวัฒนธรรม</span>
+                  <p id="era-legacy" class="font-body text-body-sm text-light-on-surface font-medium">ปราสาทหินทราย ชลประทานการทำนา และระบบเมืองของชาวไท</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. THAI CULTURE AND TRADITIONS -->
+    <section id="culture" class="py-section border-b border-light-outline-variant bg-light-surface">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end mb-gutter-xl pb-gutter-lg border-b border-light-outline-variant">
+          <div class="lg:col-span-7">
+            <span class="font-label text-label-md text-light-secondary uppercase tracking-wider block mb-2" data-i18n="secCultureTag">02 / มรดกทางวัฒนธรรม</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary" data-i18n="secCultureTitle">วัฒนธรรม ภาษา และประเพณีอันงดงามของไทย</h2>
+          </div>
+          <p class="lg:col-span-5 font-body text-body-md text-light-on-surface-variant text-pretty" data-i18n="secCultureSub">
+            มีรากฐานจากพระพุทธศาสนาเถรวาท ศิลปะราชสำนัก และความเอื้อเฟื้อเผื่อแผ่ สะท้อนผ่านกิริยามารยาท เทศกาล และงานช่างฝีมือ
+          </p>
+        </div>
+
+        <!-- COMPONENT: tabs-with-icon -->
+        <div data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon" class="w-full">
+          <div role="tablist" aria-label="หมวดหมู่วัฒนธรรม" class="flex flex-wrap gap-gutter-sm mb-gutter-xl">
+            <button type="button" onclick="selectCultureTab(&#39;festivals&#39;)" data-culture-btn="festivals" role="tab" aria-selected="true" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-secondary text-light-on-secondary font-body transition-colors">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">celebration</span>
+              <span data-design-text-token="label-lg" class="text-label-lg">เทศกาลและประเพณี</span>
+            </button>
+            <button type="button" onclick="selectCultureTab(&#39;attire&#39;)" data-culture-btn="attire" role="tab" aria-selected="false" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:border-light-primary font-body transition-colors">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">checkroom</span>
+              <span data-design-text-token="label-lg" class="text-label-lg">การแต่งกายและภาษา</span>
+            </button>
+            <button type="button" onclick="selectCultureTab(&#39;arts&#39;)" data-culture-btn="arts" role="tab" aria-selected="false" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:border-light-primary font-body transition-colors">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">music_note</span>
+              <span data-design-text-token="label-lg" class="text-label-lg">นาฏศิลป์ ดนตรี และวิถีชีวิต</span>
+            </button>
+            <button type="button" onclick="selectCultureTab(&#39;buddhism&#39;)" data-culture-btn="buddhism" role="tab" aria-selected="false" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:border-light-primary font-body transition-colors">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">temple_buddhist</span>
+              <span data-design-text-token="label-lg" class="text-label-lg">พระพุทธศาสนาและมารยาท</span>
+            </button>
+          </div>
+
+          <!-- Panel 1: Festivals -->
+          <div data-culture-panel="festivals" role="tabpanel" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+            <article class="lg:col-span-6 bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOeb2JNjCM1kVSSkI4Ic7JbV9hdKGMlPj1icE-r_v9ZUbpGgxXxPerh6YXFdVQbOURGw5XPhwoLI12oME14z53VU40vAAj6SXz0TS0jbawNh0d-FC9D9n9yT8jJDqQer-i5qPm_xee0Tvv1x7WhmBQLEGirl6IakKARvuOEp5k-8qwZ0wsKRYCmJAjOAAKH735B0H01NFzMjLaDoCOuWDneUUWzz77IxJnwk2y--egtvjAS04wchE7kamluMTi" alt="ประเพณีลอยกระทงและยี่เป็งในประเทศไทย" class="w-full h-64 object-cover" data-stitch-original-src="a6274b9b090e9565===../../images/culture_loy_krathong.jpg">
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-md text-light-secondary uppercase">วันเพ็ญเดือน 12 (พฤศจิกายน)</span>
+                <h3 class="font-headline text-headline-sm text-light-primary">ประเพณีลอยกระทงและยี่เป็ง</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-balance">
+                  ทั่วประเทศไทยร่วมประดิษฐ์กระทงใบตองรูปดอกบัวประดับธูปเทียนเพื่อขอขมาพระแม่คงคาและปล่อยวางความทุกข์โศก ขณะที่ทางภาคเหนืออย่างเชียงใหม่มีการปล่อยโคมลอยนับพันดวงสว่างไสวเต็มท้องฟ้ายามค่ำคืน
+                </p>
+              </div>
+            </article>
+            <article class="lg:col-span-6 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-md text-light-secondary uppercase">13 – 15 เมษายน • ปีใหม่ไทย</span>
+                <h3 class="font-headline text-headline-sm text-light-primary">ประเพณีสงกรานต์</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant">
+                  ได้รับการขึ้นทะเบียนเป็นมรดกวัฒนธรรมที่จับต้องไม่ได้ของยูเนสโก ช่วงเช้าเริ่มด้วยการทำบุญตักบาตร สรงน้ำพระ และรดน้ำดำหัวผู้ใหญ่เพื่อขอพร ก่อนจะเข้าสู่การเล่นน้ำคลายร้อนอย่างสนุกสนานทั่วประเทศ
+                </p>
+              </div>
+              <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md grid grid-cols-2 gap-gutter-md">
+                <div>
+                  <span class="font-label text-label-sm text-light-on-surface-variant uppercase block">ความหมาย</span>
+                  <span class="font-body text-body-sm text-light-on-surface font-medium">การชำระล้างและเริ่มต้นใหม่</span>
+                </div>
+                <div>
+                  <span class="font-label text-label-sm text-light-on-surface-variant uppercase block">พิธีกรรมสำคัญ</span>
+                  <span class="font-body text-body-sm text-light-on-surface font-medium">สรงน้ำพระและรดน้ำดำหัว</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Panel 2: Clothing & Language -->
+          <div data-culture-panel="attire" role="tabpanel" class="hidden grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+            <article class="lg:col-span-6 bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC8X3ZlbqGeTC5sy-Yu-_Wa5vsJSmF-jZHWOAhypM6zVyDSk1-ZUrnIJaxAARoO-CNPsQSh6YjFcqWOfPa-ql7WgHcHl7h8No7UV5bzhKHrs2KlO9MPtKsu3BU0tWosRLDZSlK3Enoga12R_0tHQ1HzVvm5_X74y3V8NsKaYw35Bfj5-AUaKQYUlm32sYcgn5MvpItgQyb6oQBNgxD_Mrhav1WL6hV3hLzq8zjz41XYdw-yBGkxJvINANQipA" alt="ชุดไทยจักรีผ้าไหมไทย" class="w-full h-64 object-cover" data-stitch-original-src="d4ee26a362207e37===../../images/culture_thai_attire.jpg">
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-md text-light-secondary uppercase">ชุดไทยพระราชนิยม • มรดกผ้าไหม</span>
+                <h3 class="font-headline text-headline-sm text-light-primary">การแต่งกายชุดไทย</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant">
+                  สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง ทรงกำหนดชุดไทยพระราชนิยม 8 แบบ เช่น ชุดไทยจักรี ชุดไทยบรมพิมาน รวมถึงเสื้อพระราชทานสำหรับสุภาพบุรุษ ตัดเย็บจากผ้าไหมทอมืออันวิจิตร
+                </p>
+              </div>
+            </article>
+            <article class="lg:col-span-6 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-md text-light-secondary uppercase">ภาษาไทย • อักษรไทยโบราณ</span>
+                <h3 class="font-headline text-headline-sm text-light-primary">ภาษาไทยและอักษรไทย</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant">
+                  พ่อขุนรามคำแหงมหาราชทรงประดิษฐ์อักษรไทยขึ้นเมื่อ พ.ศ. 1826 ประกอบด้วยพยัญชนะ 44 รูป สระ 32 เสียง และวรรณยุกต์ 5 เสียง (สามัญ เอก โท ตรี จัตวา) พร้อมคำลงท้ายสุภาพอย่าง &#34;ครับ&#34; และ &#34;ค่ะ&#34;
+                </p>
+              </div>
+              <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md grid grid-cols-3 gap-gutter-md">
+                <div>
+                  <span class="font-label text-label-sm text-light-on-surface-variant uppercase block">ทักทาย</span>
+                  <span class="font-body text-body-sm text-light-primary font-semibold">สวัสดี (Sawasdee)</span>
+                </div>
+                <div>
+                  <span class="font-label text-label-sm text-light-on-surface-variant uppercase block">ขอบคุณ</span>
+                  <span class="font-body text-body-sm text-light-primary font-semibold">ขอบคุณ (Khob Khun)</span>
+                </div>
+                <div>
+                  <span class="font-label text-label-sm text-light-on-surface-variant uppercase block">ชมเชย</span>
+                  <span class="font-body text-body-sm text-light-primary font-semibold">อร่อย (Aroi)</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Panel 3: Dance, Music & Customs -->
+          <div data-culture-panel="arts" role="tabpanel" class="hidden grid grid-cols-1 md:grid-cols-2 gap-gutter-xl">
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-md text-light-secondary uppercase">ศิลปะการแสดงชั้นสูง</span>
+              <h3 class="font-headline text-headline-sm text-light-primary">นาฏศิลป์ไทยและดนตรีไทย</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">
+                การแสดงโขนซึ่งได้รับการขึ้นทะเบียนมรดกโลกจากยูเนสโก ถ่ายทอดเรื่องรามเกียรติ์ผ่านหัวโขนอันประณีตและท่ารำอันอ่อนช้อย บรรเลงประกอบโดยวงปี่พาทย์ที่มีระนาดเอก ปี่ใน และฆ้องวงใหญ่เป็นหัวใจ
+              </p>
+            </article>
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-md text-light-secondary uppercase">ความกลมเกลียวในสังคม</span>
+              <h3 class="font-headline text-headline-sm text-light-primary">ประเพณี การไหว้ และวิถีชีวิต</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">
+                คนไทยทักทายกันด้วย &#34;การไหว้&#34; ที่ปรับระดับมือตามความเคารพ วิถีชีวิตประจำวันขับเคลื่อนด้วยความมีน้ำใจ ความเกรงใจ และความยิ้มแย้มแจ่มใสอันเป็นที่มาของสมญานาม &#34;สยามเมืองยิ้ม&#34;
+              </p>
+            </article>
+          </div>
+
+          <!-- Panel 4: Buddhism & Etiquette -->
+          <div data-culture-panel="buddhism" role="tabpanel" class="hidden grid grid-cols-1 md:grid-cols-2 gap-gutter-xl">
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-md text-light-secondary uppercase">พระพุทธศาสนาเถรวาท • ร้อยละ 93 ของประชากร</span>
+              <h3 class="font-headline text-headline-sm text-light-primary">รากฐานทางจิตวิญญาณ</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">
+                วัดกว่า 40,000 แห่งทั่วประเทศเป็นศูนย์รวมจิตใจ ชุมชน และสถาปัตยกรรม ประเพณีตักบาตรยามเช้าและการทำบุญช่วยหล่อหลอมความเมตตากรุณา ความกตัญญู และความสงบในจิตใจ
+              </p>
+            </article>
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-md text-light-secondary uppercase">มารยาทสำหรับผู้มาเยือน</span>
+              <h3 class="font-headline text-headline-sm text-light-primary">การปฏิบัติตนในวัดและสังคมไทย</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">
+                ควรถอดรองเท้าก่อนเข้าอุโบสถหรือบ้านเรือน แต่งกายสุภาพมิดชิดเมื่อเข้าชมศาสนสถาน ไม่ชี้เท้าไปทางพระพุทธรูปหรือผู้อื่น และให้ความเคารพต่อศีรษะซึ่งถือเป็นส่วนสูงสุดของร่างกาย
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. FAMOUS THAI PRODUCTS -->
+    <section id="products" class="py-section border-b border-light-outline-variant bg-light-surface-container-lowest">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end mb-gutter-xl pb-gutter-lg border-b border-light-outline-variant">
+          <div class="lg:col-span-7">
+            <span class="font-label text-label-md text-light-secondary uppercase tracking-wider block mb-2" data-i18n="secProductsTag">03 / หัตถกรรมและสินค้า OTOP</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary" data-i18n="secProductsTitle">สินค้าขึ้นชื่อและเอกลักษณ์ท้องถิ่นไทย</h2>
+          </div>
+          <p class="lg:col-span-5 font-body text-body-md text-light-on-surface-variant text-pretty" data-i18n="secProductsSub">
+            ตั้งแต่เครื่องเบญจรงค์และผ้าไหมมัดหมี่ทอมือแห่งภาคอีสาน ไปจนถึงสินค้าภูมิปัญญาชุมชน OTOP ทั่วทุกภูมิภาคของไทย
+          </p>
+        </div>
+
+        <!-- Product Region Filter -->
+        <div class="flex flex-wrap gap-gutter-sm mb-gutter-lg" role="group" aria-label="กรองสินค้าตามภูมิภาค">
+          <button type="button" onclick="filterProducts(&#39;all&#39;)" data-prod-filter="all" class="px-gutter-md py-2 rounded font-label text-label-md bg-light-primary text-light-on-primary transition-colors">ทุกภูมิภาค</button>
+          <button type="button" onclick="filterProducts(&#39;North&#39;)" data-prod-filter="North" class="px-gutter-md py-2 rounded font-label text-label-md bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:border-light-primary transition-colors">ภาคเหนือ</button>
+          <button type="button" onclick="filterProducts(&#39;Northeast&#39;)" data-prod-filter="Northeast" class="px-gutter-md py-2 rounded font-label text-label-md bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:border-light-primary transition-colors">ภาคตะวันออกเฉียงเหนือ (อีสาน)</button>
+          <button type="button" onclick="filterProducts(&#39;Central&#39;)" data-prod-filter="Central" class="px-gutter-md py-2 rounded font-label text-label-md bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:border-light-primary transition-colors">ภาคกลาง</button>
+          <button type="button" onclick="filterProducts(&#39;South&#39;)" data-prod-filter="South" class="px-gutter-md py-2 rounded font-label text-label-md bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:border-light-primary transition-colors">ภาคใต้</button>
+        </div>
+
+        <div id="products-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Populated & filterable via JS for seamless search + region filtering -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 & 8. INTERACTIVE TOURIST ATTRACTIONS, SEARCH & MAP OF THAILAND -->
+    <section id="destinations" class="py-section border-b border-light-outline-variant bg-light-surface">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end mb-gutter-xl pb-gutter-lg border-b border-light-outline-variant">
+          <div class="lg:col-span-7">
+            <span class="font-label text-label-md text-light-secondary uppercase tracking-wider block mb-2" data-i18n="secDestTag">04 / แผนที่ท่องเที่ยว 5 ภูมิภาค</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary" data-i18n="secDestTitle">สถานที่ท่องเที่ยวยอดนิยมทั่ว 5 ภูมิภาค</h2>
+          </div>
+          <p class="lg:col-span-5 font-body text-body-md text-light-on-surface-variant text-pretty" data-i18n="secDestSub">
+            คลิกเลือกภูมิภาคบนแผนที่แบบอินเทอร์แอคทีฟหรือตัวกรองด้านล่าง เพื่อสำรวจสถานที่ท่องเที่ยวทั้ง 19 แห่ง พร้อมเกร็ดความรู้และจุดเด่นสำคัญ
+          </p>
+        </div>
+
+        <!-- Unified Live Search Bar for Attractions & Products -->
+        <div id="explorer-search" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md mb-gutter-xl flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-md">
+          <div class="relative flex-1">
+            <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2" aria-hidden="true">search</span>
+            <input type="search" id="global-search" oninput="handleSearch(this.value)" placeholder="ค้นหาสถานที่ท่องเที่ยวหรือสินค้าไทย (เช่น เชียงใหม่, ผ้าไหม, ภูเก็ต, เบญจรงค์)..." aria-label="ค้นหาสถานที่ท่องเที่ยวและสินค้าไทยขึ้นชื่อ" class="w-full pl-10 pr-4 py-2.5 rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </div>
+          <span id="search-count" class="font-label text-label-md text-light-on-surface-variant uppercase shrink-0">แสดง 19 สถานที่</span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <!-- Interactive SVG Map of Thailand -->
+          <div class="lg:col-span-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+              <span class="font-label text-label-md text-light-primary uppercase">แผนที่อินเทอร์แอคทีฟ</span>
+              <span class="font-label text-label-sm text-light-secondary">คลิกเลือกภูมิภาค</span>
+            </div>
+
+            <svg viewBox="0 0 320 520" class="w-full max-w-xs mx-auto h-auto" role="img" aria-label="แผนที่ภูมิภาคประเทศไทยแบบอินเทอร์แอคทีฟ">
+              <!-- Northern Thailand -->
+              <path d="M85,35 L155,25 L175,75 L150,140 L90,145 L65,95 Z" onclick="selectRegion(&#39;north&#39;)" id="map-north" class="cursor-pointer fill-light-primary stroke-light-surface-container-lowest stroke-2 transition-colors hover:fill-light-secondary"></path>
+              <!-- Northeastern Thailand (Isan) -->
+              <path d="M175,75 L275,85 L295,155 L265,205 L180,195 L150,140 Z" onclick="selectRegion(&#39;northeast&#39;)" id="map-northeast" class="cursor-pointer fill-light-surface-container-highest stroke-light-surface-container-lowest stroke-2 transition-colors hover:fill-light-secondary"></path>
+              <!-- Central Thailand -->
+              <path d="M90,145 L150,140 L180,195 L165,260 L105,255 L85,200 Z" onclick="selectRegion(&#39;central&#39;)" id="map-central" class="cursor-pointer fill-light-surface-container-highest stroke-light-surface-container-lowest stroke-2 transition-colors hover:fill-light-secondary"></path>
+              <!-- Eastern Thailand -->
+              <path d="M165,260 L225,245 L235,305 L185,310 L160,280 Z" onclick="selectRegion(&#39;east&#39;)" id="map-east" class="cursor-pointer fill-light-surface-container-highest stroke-light-surface-container-lowest stroke-2 transition-colors hover:fill-light-secondary"></path>
+              <!-- Southern Thailand -->
+              <path d="M105,255 L145,260 L130,355 L165,445 L140,495 L100,455 L85,365 Z" onclick="selectRegion(&#39;south&#39;)" id="map-south" class="cursor-pointer fill-light-surface-container-highest stroke-light-surface-container-lowest stroke-2 transition-colors hover:fill-light-secondary"></path>
+
+              <!-- Pin Labels -->
+              <circle cx="112" cy="85" r="5" class="fill-gold-accent pointer-events-none"></circle>
+              <text x="122" y="89" class="fill-light-on-primary font-label text-[11px] font-semibold pointer-events-none">เชียงใหม่</text>
+
+              <circle cx="230" cy="145" r="5" class="fill-gold-accent pointer-events-none"></circle>
+              <text x="195" y="165" class="fill-light-on-surface font-label text-[11px] font-semibold pointer-events-none">อีสาน</text>
+
+              <circle cx="135" cy="225" r="5" class="fill-gold-accent pointer-events-none"></circle>
+              <text x="115" y="213" class="fill-light-on-surface font-label text-[11px] font-semibold pointer-events-none">กรุงเทพฯ</text>
+
+              <circle cx="200" cy="280" r="5" class="fill-gold-accent pointer-events-none"></circle>
+              <text x="175" y="270" class="fill-light-on-surface font-label text-[11px] font-semibold pointer-events-none">ตะวันออก</text>
+
+              <circle cx="118" cy="405" r="5" class="fill-gold-accent pointer-events-none"></circle>
+              <text x="128" y="409" class="fill-light-on-surface font-label text-[11px] font-semibold pointer-events-none">ภูเก็ต / กระบี่</text>
+            </svg>
+
+            <div class="grid grid-cols-1 gap-2 pt-gutter-sm border-t border-light-outline-variant">
+              <button type="button" onclick="selectRegion(&#39;all&#39;)" data-region-btn="all" class="w-full text-left px-3 py-2 rounded font-label text-label-md bg-light-surface-container-low text-light-on-surface hover:bg-light-primary hover:text-light-on-primary transition-colors">ทุกภูมิภาค (19 แห่ง)</button>
+              <button type="button" onclick="selectRegion(&#39;north&#39;)" data-region-btn="north" class="w-full text-left px-3 py-2 rounded font-label text-label-md bg-light-primary text-light-on-primary transition-colors">1. ภาคเหนือ (4 แห่ง)</button>
+              <button type="button" onclick="selectRegion(&#39;northeast&#39;)" data-region-btn="northeast" class="w-full text-left px-3 py-2 rounded font-label text-label-md bg-light-surface-container-low text-light-on-surface hover:bg-light-primary hover:text-light-on-primary transition-colors">2. ภาคตะวันออกเฉียงเหนือ / อีสาน (3 แห่ง)</button>
+              <button type="button" onclick="selectRegion(&#39;central&#39;)" data-region-btn="central" class="w-full text-left px-3 py-2 rounded font-label text-label-md bg-light-surface-container-low text-light-on-surface hover:bg-light-primary hover:text-light-on-primary transition-colors">3. ภาคกลาง (4 แห่ง)</button>
+              <button type="button" onclick="selectRegion(&#39;east&#39;)" data-region-btn="east" class="w-full text-left px-3 py-2 rounded font-label text-label-md bg-light-surface-container-low text-light-on-surface hover:bg-light-primary hover:text-light-on-primary transition-colors">4. ภาคตะวันออก (3 แห่ง)</button>
+              <button type="button" onclick="selectRegion(&#39;south&#39;)" data-region-btn="south" class="w-full text-left px-3 py-2 rounded font-label text-label-md bg-light-surface-container-low text-light-on-surface hover:bg-light-primary hover:text-light-on-primary transition-colors">5. ภาคใต้ (5 แห่ง)</button>
+            </div>
+          </div>
+
+          <!-- Destination Cards Grid -->
+          <div class="lg:col-span-8">
+            <div id="destinations-grid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. THAI FOOD -->
+    <section id="food" class="py-section border-b border-light-outline-variant bg-light-surface-container-lowest">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end mb-gutter-xl pb-gutter-lg border-b border-light-outline-variant">
+          <div class="lg:col-span-7">
+            <span class="font-label text-label-md text-light-secondary uppercase tracking-wider block mb-2" data-i18n="secFoodTag">05 / มรดกอาหารไทย</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary" data-i18n="secFoodTitle">อาหารไทยยอดนิยม: ความสมดุลแห่ง 5 รสชาติ</h2>
+          </div>
+          <p class="lg:col-span-5 font-body text-body-md text-light-on-surface-variant text-pretty" data-i18n="secFoodSub">
+            ศาสตร์แห่งอาหารไทยผสานรสหวาน เปรี้ยว เค็ม เผ็ด และกลมกล่อมได้อย่างลงตัว ด้วยสมุนไพรสด เครื่องแกงโขลกมือ และวัตถุดิบประจำถิ่น
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Pad Thai -->
+          <article class="bg-light-surface-container-low border border-light-outline-variant rounded-md overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBqYVXBYWuoXDGYIXwV3Aj1VFgVHkTg5UmztEBMhMHyG4gsHQpNlenZeyPLWsMjjN5U_BYl8JWQHopDDrtXJMzHfu198wi8WusGvxc3auXTYwn1XufFYI-TK9CGuxZuwl2r_en82RLK0X6Iow9vbMlc2R9-sx7XbvYcBnEIeRQX4rPbUgou9RDs1z204vpSnan4SZIM5O6PskjFPhM9uUQXljSg8Z9GvNv7BUZXDKJMqflsTtGIsg" alt="ผัดไทยกุ้งสดพร้อมถั่วลิสงคั่วบด" class="w-full h-52 object-cover" data-stitch-original-src="aefea5e8039568da===../../images/food_pad_thai.jpg">
+            <div class="p-gutter-lg flex flex-col justify-between flex-1 gap-gutter-md">
+              <div>
+                <span class="font-label text-label-sm text-light-secondary uppercase block mb-1">ภาคกลาง • สตรีทฟู้ดระดับโลก</span>
+                <h3 class="font-headline text-headline-sm text-light-primary mb-2">ผัดไทย (Pad Thai)</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">
+                  เส้นจันท์ผัดซอสมะขามเปียกและน้ำตาลโตนดรสกลมกล่อม เสิร์ฟพร้อมกุ้งสด เต้าหู้ ไข่ และถั่วลิสงคั่วหอมกรุ่น
+                </p>
+              </div>
+              <div class="border-t border-light-outline-variant pt-gutter-sm">
+                <span class="font-label text-label-sm text-light-on-surface-variant uppercase block">วัตถุดิบหลัก</span>
+                <p class="font-body text-body-sm text-light-on-surface">เส้นจันท์, น้ำมะขามเปียก, กุ้งสด, ไข่, ใบกุยช่าย, ถั่วลิสง, มะนาว</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tom Yum Goong -->
+          <article class="bg-light-surface-container-low border border-light-outline-variant rounded-md overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA28cGFmKs4zrXZtOh0-C3EcbdXBUYq24IjMgiCekzaT7Ypo8h8pLCvMiTjUNo7hUvESl1qhcYjuRoVC4rfezlvu1zEtG7uB3JS34tG_WAoRHNwLuEQTs7p3-8EmxiJUMFDAlYNeWdm_q1miT3byEQ3r04IxsUw3Pp8DODgsgNiNLmyBOFLOZc1RMfPwlItH4vz-17bwjdFMPXJNR4mHmN0ja63B5s2MaNrEG8LsfLcC14LsLzB" alt="ต้มยำกุ้งรสจัดจ้าน" class="w-full h-52 object-cover" data-stitch-original-src="ec1a57ad02e66810===../../images/food_tom_yum.jpg">
+            <div class="p-gutter-lg flex flex-col justify-between flex-1 gap-gutter-md">
+              <div>
+                <span class="font-label text-label-sm text-light-secondary uppercase block mb-1">ภาคกลาง • มรดกภูมิปัญญา UNESCO</span>
+                <h3 class="font-headline text-headline-sm text-light-primary mb-2">ต้มยำกุ้ง (Tom Yum Goong)</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">
+                  น้ำซุปรสเปรี้ยวเผ็ดหอมสมุนไพร จากตะไคร้ทุบ ข่า ใบมะกรูด พริกขี้หนู และกุ้งแม่น้ำเนื้อแน่น
+                </p>
+              </div>
+              <div class="border-t border-light-outline-variant pt-gutter-sm">
+                <span class="font-label text-label-sm text-light-on-surface-variant uppercase block">วัตถุดิบหลัก</span>
+                <p class="font-body text-body-sm text-light-on-surface">กุ้งแม่น้ำ, ตะไคร้, ข่า, ใบมะกรูด, พริกเผา, น้ำมะนาว</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Green Curry -->
+          <article class="bg-light-surface-container-low border border-light-outline-variant rounded-md overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCVnVy2_9l307HbSjdkMFhdedjPCsXqZ4W9M90ExSC-gCMZ1w28XRRLvnyBeR4appnucCo2EHAOMTNdVnwd_aYehCkgFsuO6OFswJH9z1CtZJcHWwNJguoUELC0jt9b1N59cHBvV8rGk5DAn-nbvvxAk_fZlFPKU-mrqXyc2yzJKuPcA5kyKwSU3D246wEq2rsdnvGPScHytdygKyLRP5H4GLwkSamIU3uti3EQMHWwKJdVP_0YI_afGo0" alt="แกงเขียวหวานเสิร์ฟพร้อมข้าวหอมมะลิ" class="w-full h-52 object-cover" data-stitch-original-src="da17853974033ebe===../../images/food_green_curry.jpg">
+            <div class="p-gutter-lg flex flex-col justify-between flex-1 gap-gutter-md">
+              <div>
+                <span class="font-label text-label-sm text-light-secondary uppercase block mb-1">ภาคกลาง • แกงไทยตำรับชาววัง</span>
+                <h3 class="font-headline text-headline-sm text-light-primary mb-2">แกงเขียวหวาน (Green Curry)</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">
+                  แกงกะทิเข้มข้นสีเขียวมรกตจากพริกขี้หนูเขียวสด โหระพา และเครื่องแกงสมุนไพรโขลกละเอียด
+                </p>
+              </div>
+              <div class="border-t border-light-outline-variant pt-gutter-sm">
+                <span class="font-label text-label-sm text-light-on-surface-variant uppercase block">วัตถุดิบหลัก</span>
+                <p class="font-body text-body-sm text-light-on-surface">พริกแกงเขียวหวาน, หัวกะทิ, มะเขือเปราะ, ใบโหระพา, ใบมะกรูด</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Som Tam -->
+          <article class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div>
+              <span class="font-label text-label-sm text-light-secondary uppercase block mb-1">ภาคอีสาน • สลัดรสจัดจ้าน</span>
+              <h3 class="font-headline text-headline-sm text-light-primary mb-2">ส้มตำ (Som Tam)</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">
+                มะละกอดิบสับกรอบตำในครกดินเผา คลุกเคล้าพริกสด น้ำตาลปี๊บ มะนาว มะเขือเทศราชินี และถั่วลิสงคั่ว ให้รสชาติจัดจ้านและสดชื่น
+              </p>
+            </div>
+            <div class="border-t border-light-outline-variant pt-gutter-sm">
+              <span class="font-label text-label-sm text-light-on-surface-variant uppercase block">วัตถุดิบหลัก</span>
+              <p class="font-body text-body-sm text-light-on-surface">มะละกอดิบ, พริกขี้หนู, กระเทียม, น้ำปลา, มะนาว, ถั่วฝักยาว, ถั่วลิสง</p>
+            </div>
+          </article>
+
+          <!-- Massaman Curry -->
+          <article class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div>
+              <span class="font-label text-label-sm text-light-secondary uppercase block mb-1">ภาคใต้ • มรดกเครื่องเทศสายไหม</span>
+              <h3 class="font-headline text-headline-sm text-light-primary mb-2">แกงมัสมั่น (Massaman Curry)</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">
+                แกงกะทิรสละมุนผสานเครื่องเทศคั่วหอม ทั้งกระวาน อบเชย กานพลู และโป๊ยกั๊ก เคี่ยวกับเนื้อนุ่มและมันฝรั่งจนเข้าเนื้อ
+              </p>
+            </div>
+            <div class="border-t border-light-outline-variant pt-gutter-sm">
+              <span class="font-label text-label-sm text-light-on-surface-variant uppercase block">วัตถุดิบหลัก</span>
+              <p class="font-body text-body-sm text-light-on-surface">ลูกกระวาน, อบเชย, น้ำมะขามเปียก, กะทิ, มันฝรั่ง, ถั่วลิสงคั่ว</p>
+            </div>
+          </article>
+
+          <!-- Mango Sticky Rice -->
+          <article class="bg-light-surface-container-low border border-light-outline-variant rounded-md overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCKmQ1X4IAjw5mgptuXPdnoG7JA3UnltgH6ZX0C3dpqhMpQpNJQSvnPJhVW5vaQk2CEtkRbAGKL-t0a9xeFmmmKgjaJQIMulrNCbvdGFYiEpXMNpnt9BWKQOYZVAz1z06mM2OMeHzYQmIkOkmwViVJ8Mor4kcWBEjF-o_qEukv_s4LEMAm65rn2skEtXrNWuLLAe3PzSNEhMpRGqfV_P8WrDv6E9rNeG7cWED317WjbqLypBAp5paw3_B5O7iNodQY" alt="ข้าวเหนียวมะม่วงของหวานยอดนิยม" class="w-full h-52 object-cover" data-stitch-original-src="99f24149f15a8950===../../images/food_mango_sticky_rice.jpg">
+            <div class="p-gutter-lg flex flex-col justify-between flex-1 gap-gutter-md">
+              <div>
+                <span class="font-label text-label-sm text-light-secondary uppercase block mb-1">ทั่วประเทศ • ของหวานยอดนิยม</span>
+                <h3 class="font-headline text-headline-sm text-light-primary mb-2">ข้าวเหนียวมะม่วง (Mango Sticky Rice)</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">
+                  ข้าวเหนียวมูนกะทิสดรสหวานมันเค็ม เสิร์ฟเคียงมะม่วงน้ำดอกไม้สุกหอมหวานและถั่วทองคั่วกรอบ
+                </p>
+              </div>
+              <div class="border-t border-light-outline-variant pt-gutter-sm">
+                <span class="font-label text-label-sm text-light-on-surface-variant uppercase block">วัตถุดิบหลัก</span>
+                <p class="font-body text-body-sm text-light-on-surface">ข้าวเหนียวเขี้ยวงู, มะม่วงน้ำดอกไม้, หัวกะทิ, ใบเตย, ถั่วทองคั่ว</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. INTERACTIVE GALLERY STRIP -->
+    <section class="py-section border-b border-light-outline-variant bg-light-surface">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-gutter-xl pb-gutter-md border-b border-light-outline-variant">
+          <div>
+            <span class="font-label text-label-md text-light-secondary uppercase tracking-wider block mb-2">06 / คลังภาพความงาม</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary">แกลเลอรีภาพถ่ายประเทศไทย</h2>
+          </div>
+          <span class="font-label text-label-md text-light-on-surface-variant">คลิกที่ภาพเพื่อขยายขนาด</span>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-gutter-md">
+          <button type="button" onclick="openGallery(&#39;../../images/hero_thailand_temple.jpg&#39;, &#39;วัดอรุณราชวรารามราชวรมหาวิหาร กรุงเทพมหานคร&#39;)" class="group relative aspect-video overflow-hidden rounded border border-light-outline-variant focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold-accent">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCCaNT919xxPxipFVi08Sqrt_5T0DnIgS2LuFMslLkjPsPnIxIJLUoqxkLTKQdd1mtsi95p2igGlkAoX-isOxKzzS52WwSTo63JeOW19jhXR8lBIxSln7gAdg_OzfTJJZoqJolyzyA84HR9faxvpJPrcUfL2wZxLXxbO-qicI6XbJ_xDalEmne6-uQe0047lit_jnO8GHkHMFz4DQH7gsp-Hhpe5lquE0oSzTGOzxwkhAzSBsIWHD1L-fHTWN8" alt="วัดอรุณราชวราราม กรุงเทพมหานคร" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="64bfbb5473868c2e===../../images/hero_thailand_temple.jpg">
+          </button>
+          <button type="button" onclick="openGallery(&#39;../../images/dest_phang_nga.jpg&#39;, &#39;ภูเขาหินปูนอ่าวพังงา ภาคใต้&#39;)" class="group relative aspect-video overflow-hidden rounded border border-light-outline-variant focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold-accent">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBBVUUD93VMzCZFytEzXLEuIiaFdghl5CGyXzumHERrJiQeneY7PfkJH_mJiuyjMspeXCN2VrCjFxh_KK6OLW1ezacR7wEZnXN1BEnj5YIkbNaSTCzqZXPWfx-nnAOP9rUzTGg-t_lJOXwWpyCxbKw7Pq85LRfzf_Gs0NX9skbLd4O7_SnVcoCiCq6nojdadTIBvYVQ1e1UkiQmyl8N_nmGgGfV6UCpzYUSrLqr0e44PNkP_-Bk3Uw" alt="อ่าวพังงา" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="35a60bc3e5896b28===../../images/dest_phang_nga.jpg">
+          </button>
+          <button type="button" onclick="openGallery(&#39;../../images/culture_loy_krathong.jpg&#39;, &#39;ประเพณีลอยกระทงและยี่เป็ง&#39;)" class="group relative aspect-video overflow-hidden rounded border border-light-outline-variant focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold-accent">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOeb2JNjCM1kVSSkI4Ic7JbV9hdKGMlPj1icE-r_v9ZUbpGgxXxPerh6YXFdVQbOURGw5XPhwoLI12oME14z53VU40vAAj6SXz0TS0jbawNh0d-FC9D9n9yT8jJDqQer-i5qPm_xee0Tvv1x7WhmBQLEGirl6IakKARvuOEp5k-8qwZ0wsKRYCmJAjOAAKH735B0H01NFzMjLaDoCOuWDneUUWzz77IxJnwk2y--egtvjAS04wchE7kamluMTi" alt="ลอยกระทงและยี่เป็ง" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="a6274b9b090e9565===../../images/culture_loy_krathong.jpg">
+          </button>
+          <button type="button" onclick="openGallery(&#39;../../images/dest_chiang_mai.jpg&#39;, &#39;วัดพระธาตุดอยสุเทพราชวรวิหาร เชียงใหม่&#39;)" class="group relative aspect-video overflow-hidden rounded border border-light-outline-variant focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold-accent">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCfu_3qNFdGeHUiQ65dPTT-fvaqQbBQul0qz6x_hrXpnq8z8i_zk8yYzRao-EbWrdK3nGPCT3SsQd5xlX3SRgFs0ghsG4CNkOg1UhwypbYtudf3gduNF_sapwKLjVzJBca0Z0BJkEiWLb_52RXJ7DKYgI5KXw_u15gepdTjU7oQizfvZO8-ZWsCvBBXMNOSetZJzpwFuG_Qh06rGTcMeQCNfe81AlLq7nO-T7pqu5qawC_FKorCkS0f3g" alt="วัดพระธาตุดอยสุเทพ เชียงใหม่" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="27979754281d75a4===../../images/dest_chiang_mai.jpg">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. ABOUT THAILAND (SWISS-GRID SPECIFICATION BLOCK) -->
+    <section id="about" class="py-section bg-light-surface-container-lowest">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <div>
+              <span class="font-label text-label-md text-light-secondary uppercase tracking-wider block mb-2" data-i18n="secAboutTag">07 / ข้อมูลจำเพาะประเทศไทย</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary" data-i18n="secAboutTitle">เกี่ยวกับประเทศไทย</h2>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              ราชอาณาจักรไทยตั้งอยู่ใจกลางภูมิภาคเอเชียตะวันออกเฉียงใต้ภาคพื้นทวีป เชื่อมโยงทะเลอันดามันและอ่าวไทย เดิมรู้จักกันในนาม &#34;สยาม&#34; จนถึงปี พ.ศ. 2482 คำว่า &#34;ไทย&#34; มีความหมายว่า &#34;อิสรภาพ&#34;
+            </p>
+
+            <!-- National Flag (Trairanga) Card -->
+            <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-md text-light-primary uppercase">ธงชาติไทย • ธงไตรรงค์</span>
+                <span class="font-label text-label-sm text-light-on-surface-variant">ประกาศใช้ พ.ศ. 2460</span>
+              </div>
+              <div class="w-full h-28 rounded overflow-hidden border border-light-outline-variant grid grid-rows-6" role="img" aria-label="ธงชาติไทย: แถบแนวนอน 5 แถบ ได้แก่ สีแดง สีขาว สีน้ำเงินเข้มขนาดสองเท่า สีขาว และสีแดง">
+                <div class="bg-light-secondary"></div>
+                <div class="bg-light-surface-container-lowest"></div>
+                <div class="row-span-2 bg-light-primary"></div>
+                <div class="bg-light-surface-container-lowest"></div>
+                <div class="bg-light-secondary"></div>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant">
+                สีแดงหมายถึงชาติและความเสียสละเพื่อแผ่นดิน สีขาวหมายถึงความบริสุทธิ์และศาสนา และสีน้ำเงินเข้มตรงกลางหมายถึงสถาบันพระมหากษัตริย์ไทย
+              </p>
+            </div>
+          </div>
+
+          <!-- Structured Specification Grid -->
+          <div class="lg:col-span-7 border border-light-outline-variant rounded-md overflow-hidden bg-light-surface-container-lowest">
+            <div class="bg-light-primary text-light-on-primary px-gutter-lg py-gutter-md flex items-center justify-between">
+              <span class="font-label text-label-md uppercase tracking-wider">ราชอาณาจักรไทย • ข้อมูลสำคัญ</span>
+              <span class="font-label text-label-sm text-gold-surface">ISO 3166: TH</span>
+            </div>
+            <dl class="divide-y divide-light-outline-variant">
+              <div class="grid grid-cols-1 sm:grid-cols-3 px-gutter-lg py-gutter-md gap-2">
+                <dt class="font-label text-label-md text-light-on-surface-variant uppercase">เมืองหลวง</dt>
+                <dd class="sm:col-span-2 font-body text-body-md text-light-on-surface font-semibold">กรุงเทพมหานคร (Krung Thep Maha Nakhon)</dd>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-3 px-gutter-lg py-gutter-md gap-2">
+                <dt class="font-label text-label-md text-light-on-surface-variant uppercase">ภาษาราชการ</dt>
+                <dd class="sm:col-span-2 font-body text-body-md text-light-on-surface font-semibold">ภาษาไทย — พร้อมการใช้ภาษาอังกฤษแพร่หลายในแหล่งท่องเที่ยว</dd>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-3 px-gutter-lg py-gutter-md gap-2">
+                <dt class="font-label text-label-md text-light-on-surface-variant uppercase">สกุลเงิน</dt>
+                <dd class="sm:col-span-2 font-body text-body-md text-light-on-surface font-semibold tabular-nums">บาทไทย (THB / ฿)</dd>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-3 px-gutter-lg py-gutter-md gap-2">
+                <dt class="font-label text-label-md text-light-on-surface-variant uppercase">ภูมิศาสตร์และภูมิอากาศ</dt>
+                <dd class="sm:col-span-2 font-body text-body-md text-light-on-surface">
+                  พื้นที่ 513,120 ตร.กม. ครอบคลุมทิวเขาภาคเหนือ ที่ราบสูงโคราช ที่ราบลุ่มแม่น้ำเจ้าพระยา และคาบสมุทรภาคใต้ ภูมิอากาศแบบมรสุมเขตร้อน มี 3 ฤดู ได้แก่ ฤดูหนาว (พ.ย.–ก.พ.) ฤดูร้อน (มี.ค.–พ.ค.) และฤดูฝน (มิ.ย.–ต.ค.)
+                </dd>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-3 px-gutter-lg py-gutter-md gap-2">
+                <dt class="font-label text-label-md text-light-on-surface-variant uppercase">ประชากรและอัตลักษณ์</dt>
+                <dd class="sm:col-span-2 font-body text-body-md text-light-on-surface tabular-nums">
+                  ประชากรประมาณ 71.6 ล้านคน ปกครองในระบอบประชาธิปไตยอันมีพระมหากษัตริย์ทรงเป็นประมุข ผสานความหลากหลายทางวัฒนธรรมล้านนา อีสาน ภาคกลาง และภาคใต้ ด้วยไมตรีจิตและศิลปหัตถกรรมอันประณีต
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 10. FOOTER -->
+  <footer class="bg-light-primary text-light-on-primary border-t-4 border-gold-accent">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+      <div class="md:col-span-5 flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-8 h-6 rounded-sm overflow-hidden border border-gold-accent grid grid-rows-6 shrink-0" aria-hidden="true">
+            <div class="bg-light-secondary"></div>
+            <div class="bg-light-surface-container-lowest"></div>
+            <div class="row-span-2 bg-light-primary"></div>
+            <div class="bg-light-surface-container-lowest"></div>
+            <div class="bg-light-secondary"></div>
+          </div>
+          <span class="font-headline text-title-lg text-light-on-primary">ค้นพบประเทศไทย – ดินแดนแห่งรอยยิ้ม</span>
+        </div>
+        <p class="font-body text-body-sm text-light-inverse-on-surface max-w-prose">
+          คู่มือท่องเที่ยวและวัฒนธรรมดิจิทัลที่ถ่ายทอดประวัติศาสตร์ราชอาณาจักรไทย ประเพณีอันมีชีวิตชีวา สินค้า OTOP ท้องถิ่น อาหารไทยเลื่องชื่อ และแหล่งท่องเที่ยวงดงามทั่วประเทศ
+        </p>
+      </div>
+
+      <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-md text-gold-surface uppercase tracking-wider mb-1">เมนูลัด</span>
+        <a href="#history" class="font-body text-body-sm text-light-inverse-on-surface hover:text-gold-surface transition-colors">ประวัติศาสตร์ไทย</a>
+        <a href="#culture" class="font-body text-body-sm text-light-inverse-on-surface hover:text-gold-surface transition-colors">วัฒนธรรมและประเพณี</a>
+        <a href="#products" class="font-body text-body-sm text-light-inverse-on-surface hover:text-gold-surface transition-colors">สินค้าขึ้นชื่อของไทย</a>
+        <a href="#destinations" class="font-body text-body-sm text-light-inverse-on-surface hover:text-gold-surface transition-colors">สถานที่ท่องเที่ยว 5 ภาค</a>
+        <a href="#food" class="font-body text-body-sm text-light-inverse-on-surface hover:text-gold-surface transition-colors">อาหารไทยยอดนิยม</a>
+      </div>
+
+      <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-md text-gold-surface uppercase tracking-wider mb-1">ติดต่อและช่องทาง</span>
+        <p class="font-body text-body-sm text-light-inverse-on-surface">ศูนย์ข้อมูลท่องเที่ยว: hello@discoverthailand.guide</p>
+        <p class="font-body text-body-sm text-light-inverse-on-surface">1600 ถนนเพชรบุรีตัดใหม่ แขวงมักกะสัน เขตราชเทวี กรุงเทพฯ 10400</p>
+        <div class="flex items-center gap-gutter-md pt-2">
+          <a href="#top" aria-label="Instagram" class="w-9 h-9 rounded border border-light-on-primary-container flex items-center justify-center hover:border-gold-accent hover:text-gold-surface transition-colors">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.2.4-1.3.1-1.6.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1.1-.4-2.2-.1-1.3-.1-1.6-.1-4.9s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.2-.4 1.3-.1 1.6-.1 4.9-.1zm0-2.2C8.7 0 8.3 0 7.1.1 5.8.1 4.9.3 4.2.6c-.8.3-1.5.7-2.2 1.4C1.3 2.7.9 3.4.6 4.2.3 4.9.1 5.8.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.1 1.3.2 2.2.5 2.9.3.8.7 1.5 1.4 2.2.7.7 1.4 1.1 2.2 1.4.7.3 1.6.5 2.9.5 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c1.3-.1 2.2-.2 2.9-.5.8-.3 1.5-.7 2.2-1.4.7-.7 1.1-1.4 1.4-2.2.3-.7.5-1.6.5-2.9.1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.1-1.3-.2-2.2-.5-2.9-.3-.8-.7-1.5-1.4-2.2-.7-.7-1.4-1.1-2.2-1.4-.7-.3-1.6-.5-2.9-.5C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"></path></svg>
+          </a>
+          <a href="#top" aria-label="YouTube" class="w-9 h-9 rounded border border-light-on-primary-container flex items-center justify-center hover:border-gold-accent hover:text-gold-surface transition-colors">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.2 31.2 0 0 0 0 12a31.2 31.2 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.2 31.2 0 0 0 24 12a31.2 31.2 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"></path></svg>
+          </a>
+          <a href="#top" aria-label="X" class="w-9 h-9 rounded border border-light-on-primary-container flex items-center justify-center hover:border-gold-accent hover:text-gold-surface transition-colors">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.2 2.2h3.3l-7.2 8.2 8.5 11.3h-6.6l-5.2-6.8-5.9 6.8H1.8l7.7-8.8L1.4 2.2h6.8l4.7 6.2 5.3-6.2zm-1.2 17.5h1.8L7.1 4.1H5.2l11.8 15.6z"></path></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="border-t border-light-on-primary-container/30 py-gutter-md pb-20 px-gutter-md md:px-page-margin max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+      <span class="font-label text-label-sm text-light-inverse-on-surface">© 2026 ค้นพบประเทศไทย – ดินแดนแห่งรอยยิ้ม สงวนลิขสิทธิ์</span>
+      <span class="font-label text-label-sm text-gold-surface">SWISS-GRID CULTURAL EDITION</span>
+    </div>
+  </footer>
+
+  <!-- Back-to-Top Button -->
+  <button type="button" id="back-to-top" onclick="window.scrollTo({ top: 0, behavior: &#39;smooth&#39; })" aria-label="กลับขึ้นด้านบน" class="fixed bottom-6 right-6 z-40 w-11 h-11 rounded bg-light-secondary text-light-on-secondary border border-gold-accent shadow-md flex items-center justify-center hover:bg-light-primary transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold-accent">
+    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_upward</span>
+  </button>
+
+  <!-- Destination Detail Modal -->
+  <div id="dest-modal" class="hidden fixed inset-0 z-50 bg-light-on-surface/75 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md max-w-2xl w-full max-h-[921px] overflow-y-auto" data-stitch-vh="max-h-[921px]===max-h-[90vh]">
+      <div class="relative">
+        <img id="modal-img" src alt class="w-full h-64 object-cover">
+        <button type="button" onclick="closeModal()" aria-label="ปิดหน้าต่าง" class="absolute top-4 right-4 w-10 h-10 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant flex items-center justify-center hover:bg-light-primary hover:text-light-on-primary transition-colors">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md">
+        <span id="modal-region" class="font-label text-label-md text-light-secondary uppercase"></span>
+        <h3 id="modal-title" class="font-headline text-headline-md text-light-primary"></h3>
+        <p id="modal-desc" class="font-body text-body-md text-light-on-surface-variant"></p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md">
+          <div>
+            <span class="font-label text-label-sm text-light-on-surface-variant uppercase block mb-1">เกร็ดน่ารู้</span>
+            <p id="modal-fact" class="font-body text-body-sm text-light-on-surface"></p>
+          </div>
+          <div>
+            <span class="font-label text-label-sm text-light-on-surface-variant uppercase block mb-1">เหตุผลที่ควรมาเยือน</span>
+            <p id="modal-why" class="font-body text-body-sm text-light-on-surface"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Gallery Lightbox Modal -->
+  <div id="gallery-modal" class="hidden fixed inset-0 z-50 bg-light-on-surface/85 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-label="ตัวอย่างภาพถ่าย">
+    <div class="max-w-4xl w-full bg-light-surface-container-lowest rounded-md overflow-hidden border border-gold-accent">
+      <div class="flex items-center justify-between px-gutter-lg py-gutter-sm border-b border-light-outline-variant">
+        <span id="gallery-caption" class="font-body text-title-md text-light-primary"></span>
+        <button type="button" onclick="closeGallery()" aria-label="ปิดภาพขยาย" class="w-9 h-9 rounded border border-light-outline-variant flex items-center justify-center hover:bg-light-primary hover:text-light-on-primary transition-colors">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <img id="gallery-img" src alt class="w-full max-h-[768px] object-contain bg-light-on-surface" data-stitch-vh="max-h-[768px]===max-h-[75vh]">
+    </div>
+  </div>
+
+  <script data-stitch-original-script="78302ccb1c834cbe===../../images/dest_isan_phanom_rung.jpg|||27979754281d75a4===../../images/dest_chiang_mai.jpg|||a7519bfc9e94ce16===../../images/dest_ayutthaya.jpg|||64bfbb5473868c2e===../../images/hero_thailand_temple.jpg|||64bfbb5473868c2e===../../images/hero_thailand_temple.jpg|||7c2547fd5f6804bc===../../images/product_thai_silk.jpg|||9ea388be0b04ea49===../../images/product_benjarong.jpg|||27979754281d75a4===../../images/dest_chiang_mai.jpg|||d4ee26a362207e37===../../images/culture_thai_attire.jpg|||7c2547fd5f6804bc===../../images/product_thai_silk.jpg|||99f24149f15a8950===../../images/food_mango_sticky_rice.jpg|||27979754281d75a4===../../images/dest_chiang_mai.jpg|||27979754281d75a4===../../images/dest_chiang_mai.jpg|||27979754281d75a4===../../images/dest_chiang_mai.jpg|||27979754281d75a4===../../images/dest_chiang_mai.jpg|||78302ccb1c834cbe===../../images/dest_isan_phanom_rung.jpg|||78302ccb1c834cbe===../../images/dest_isan_phanom_rung.jpg|||78302ccb1c834cbe===../../images/dest_isan_phanom_rung.jpg|||64bfbb5473868c2e===../../images/hero_thailand_temple.jpg|||a7519bfc9e94ce16===../../images/dest_ayutthaya.jpg|||a7519bfc9e94ce16===../../images/dest_ayutthaya.jpg|||a7519bfc9e94ce16===../../images/dest_ayutthaya.jpg|||6b4f38013ef9da2b===../../images/dest_koh_chang.jpg|||6b4f38013ef9da2b===../../images/dest_koh_chang.jpg|||6b4f38013ef9da2b===../../images/dest_koh_chang.jpg|||35a60bc3e5896b28===../../images/dest_phang_nga.jpg|||35a60bc3e5896b28===../../images/dest_phang_nga.jpg|||6b4f38013ef9da2b===../../images/dest_koh_chang.jpg|||35a60bc3e5896b28===../../images/dest_phang_nga.jpg|||35a60bc3e5896b28===../../images/dest_phang_nga.jpg">
+    // Historical Eras Data
+    const ERAS = {
+      origins: {
+        period: "ก่อน พ.ศ. 1781 • อิทธิพลทวารวดี ศรีวิชัย และขอม",
+        capital: "ศูนย์กลาง: บ้านเชียง / นครปฐม",
+        title: "ต้นกำเนิดและประวัติศาสตร์ยุคแรกเริ่มของไทย",
+        desc: "หลักฐานทางโบราณคดีที่บ้านเชียงสะท้อนอารยธรรมยุคสำริดที่มีอายุกว่า 4,000 ปี ก่อนการก่อตั้งอาณาจักรไท ลุ่มน้ำเจ้าพระยาเคยรุ่งเรืองด้วยวัฒนธรรมทวารวดี อาณาจักรศรีวิชัยทางภาคใต้ และอิทธิพลสถาปัตยกรรมขอมในภาคอีสาน",
+        milestone: "การเผยแผ่พระพุทธศาสนาเถรวาทและระบบรัฐโบราณตามเส้นทางการค้า",
+        legacy: "ปราสาทหินทราย ระบบชลประทานนาข้าว และแว่นแคว้นเมืองโบราณของชาวไท",
+        img: "https://lh3.googleusercontent.com/aida/ALJJyrB1y5f08NWFZ9qaScv8Enm1qT4Ip6LGxM9cZpyLReKAwRMm0namY7NHm4UQnWrwaRkXi9MEUc1gk1AnjRl1zNdQg4pvo7UIfYUNYT17ouLkkHPvx9REpLmzrkxhAh_45FI9vpLsEJXbOF83vKmMvvYSCCQsfcrrN058A2Jyq8YHju-JdlqEm0QVj-vONzrpvRGyio5DHdgqZ2XTDGaJcCYODLc9cUzppdfa-ZBOsiNLCg5dhkqzVT0QJJVfbPgV"
+      },
+      sukhothai: {
+        period: "พ.ศ. 1781 – 1981 • รุ่งอรุณแห่งความสุข",
+        capital: "ราชธานี: สุโขทัย",
+        title: "อาณาจักรสุโขทัย",
+        desc: "สถาปนาขึ้นในปี พ.ศ. 1781 โดยพ่อขุนศรีอินทราทิตย์ สุโขทัยได้รับการยกย่องว่าเป็นรุ่งอรุณแห่งอารยธรรมไทย ในรัชสมัยพ่อขุนรามคำแหงมหาราช ทรงประดิษฐ์อักษรไทย วางรากฐานการปกครองแบบพ่อปกครองลูก และสร้างสรรค์ประติมากรรมพระพุทธรูปปางลีลาอันงดงาม",
+        milestone: "การประดิษฐ์อักษรไทยในปี พ.ศ. 1826 และจารึกหลักศิลาจารึกพ่อขุนรามคำแหง",
+        legacy: "ประเพณีลอยกระทง เครื่องสังคโลก และอุทยานประวัติศาสตร์สุโขทัยมรดกโลก",
+        img: "https://lh3.googleusercontent.com/aida/ALJJyrCfu_3qNFdGeHUiQ65dPTT-fvaqQbBQul0qz6x_hrXpnq8z8i_zk8yYzRao-EbWrdK3nGPCT3SsQd5xlX3SRgFs0ghsG4CNkOg1UhwypbYtudf3gduNF_sapwKLjVzJBca0Z0BJkEiWLb_52RXJ7DKYgI5KXw_u15gepdTjU7oQizfvZO8-ZWsCvBBXMNOSetZJzpwFuG_Qh06rGTcMeQCNfe81AlLq7nO-T7pqu5qawC_FKorCkS0f3g"
+      },
+      ayutthaya: {
+        period: "พ.ศ. 1893 – 2310 • ยุคทองแห่งการค้าสากล",
+        capital: "ราชธานี: พระนครศรีอยุธยา",
+        title: "อาณาจักรอยุธยา",
+        desc: "ตลอดระยะเวลา 417 ปี กรุงศรีอยุธยาเป็นราชธานีเกาะเมืองที่มั่งคั่งและเป็นศูนย์กลางการค้าทางทะเลระดับโลก ต้อนรับคณะทูตจากฝรั่งเศส โปรตุเกส เปอร์เซีย ญี่ปุ่น และจีน พระมหากษัตริย์ 33 พระองค์ทรงวางรากฐานกฎหมาย วรรณคดี และสถาปัตยกรรมไทย",
+        milestone: "การเจริญสัมพันธไมตรีกับชาติตะวันตกในรัชสมัยสมเด็จพระนารายณ์มหาราช",
+        legacy: "พระปรางค์ริมน้ำอันยิ่งใหญ่ นาฏศิลป์ราชสำนัก และวรรณกรรมรามเกียรติ์",
+        img: "https://lh3.googleusercontent.com/aida/ALJJyrBAjwYx76X-7brqnJyw0ffilYN_vNPpkZXpLaoMR64t--oktfMEpFJEtQUOvbkAUp7FJTBUewlO-oSpTLRWabiaBO6F7ipiDkhUUuqBNU5R3_rOkeTT-veM05yD6E6pq0kwX3gpm3iPIqK9LZrhZ9ZUNixjD8p9mWnwdJlOJthKO1x7nzGLS1FbBqUP3T4rXCJSq6Kn5_o-b0ZDF5Db9BxqVuDJZ_hC1ZCBOGwNscipjjXjsUbL_q7M"
+      },
+      thonburi: {
+        period: "พ.ศ. 2310 – 2325 • การกอบกู้เอกราชและรวมชาติ",
+        capital: "ราชธานี: กรุงธนบุรี",
+        title: "อาณาจักรธนบุรี",
+        desc: "ภายหลังการเสียกรุงศรีอยุธยาในปี พ.ศ. 2310 สมเด็จพระเจ้าตากสินมหาราชทรงรวบรวมไพร่พลกอบกู้เอกราชได้ภายในเวลาอันรวดเร็ว และทรงสถาปนาราชธานีแห่งใหม่ ณ กรุงธนบุรี ฝั่งตะวันตกของแม่น้ำเจ้าพระยา เพื่อฟื้นฟูบ้านเมืองและการค้า",
+        milestone: "การรวมแผ่นดินสยามให้เป็นปึกแผ่นอีกครั้งภายในเวลาไม่ถึงสามปี",
+        legacy: "การอนุรักษ์วัดอรุณราชวรารามและการรวบรวมคัมภีร์วรรณกรรมสำคัญของชาติ",
+        img: "https://lh3.googleusercontent.com/aida/ALJJyrCCaNT919xxPxipFVi08Sqrt_5T0DnIgS2LuFMslLkjPsPnIxIJLUoqxkLTKQdd1mtsi95p2igGlkAoX-isOxKzzS52WwSTo63JeOW19jhXR8lBIxSln7gAdg_OzfTJJZoqJolyzyA84HR9faxvpJPrcUfL2wZxLXxbO-qicI6XbJ_xDalEmne6-uQe0047lit_jnO8GHkHMFz4DQH7gsp-Hhpe5lquE0oSzTGOzxwkhAzSBsIWHD1L-fHTWN8"
+      },
+      rattanakosin: {
+        period: "พ.ศ. 2325 – ปัจจุบัน • ราชวงศ์จักรีและไทยยุคใหม่",
+        capital: "ราชธานี: กรุงเทพมหานคร",
+        title: "อาณาจักรรัตนโกสินทร์และประเทศไทยยุคใหม่",
+        desc: "พระบาทสมเด็จพระพุทธยอดฟ้าจุฬาโลกมหาราช (รัชกาลที่ 1) ทรงสถาปนากรุงเทพมหานครในปี พ.ศ. 2325 ต่อมาในสมัยรัชกาลที่ 4 และรัชกาลที่ 5 ทรงปฏิรูปการคมนาคม การศึกษา และการทูต รักษาเอกราชของชาติไว้ได้ และเปลี่ยนแปลงการปกครองในปี พ.ศ. 2475",
+        milestone: "การเลิกทาสและการวางรากฐานทางรถไฟในรัชสมัยพระบาทสมเด็จพระจุลจอมเกล้าเจ้าอยู่หัว (รัชกาลที่ 5)",
+        legacy: "พระบรมมหาราชวัง วัดพระศรีรัตนศาสดาราม และอัตลักษณ์ไทยร่วมสมัย",
+        img: "https://lh3.googleusercontent.com/aida/ALJJyrCCaNT919xxPxipFVi08Sqrt_5T0DnIgS2LuFMslLkjPsPnIxIJLUoqxkLTKQdd1mtsi95p2igGlkAoX-isOxKzzS52WwSTo63JeOW19jhXR8lBIxSln7gAdg_OzfTJJZoqJolyzyA84HR9faxvpJPrcUfL2wZxLXxbO-qicI6XbJ_xDalEmne6-uQe0047lit_jnO8GHkHMFz4DQH7gsp-Hhpe5lquE0oSzTGOzxwkhAzSBsIWHD1L-fHTWN8"
+      }
+    };
+
+    // Famous Thai Products Data
+    const PRODUCTS = [
+      { name: "ผ้าไหมมัดหมี่ไทย", region: "Northeast", origin: "ภาคตะวันออกเฉียงเหนือ (อีสาน)", desc: "ผ้าไหมทอมือมัดหมี่ย้อมสีธรรมชาติจากคราม ครั่ง และมะเกลือ โดดเด่นด้วยลวดลายเรขาคณิตอันประณีต", img: "https://lh3.googleusercontent.com/aida/ALJJyrBrqMrCpiIvCGGs5n3_jVfPYanj7h6wovia4ZCa9r_iwir9oHbsXp4mxXMgK_YLBbrf5BL9RH2zqPOMUjE5C43Wr_C_TCHKTTf_kPrB7lkSyWnMwvwGSYVeRgx7hXXW_mWiy2h06t9v0TP0Qe-yGP7m57nH9ZNuz3S4P8Q5lwo98h12uEvXMpst8kuUluhMLcWCkxIoU4sX1gNokhQvX2zo2IiiTh3cRiDZwYtfQZlWZtKcxYeODji_AKPp" },
+      { name: "เครื่องเบญจรงค์", region: "Central", origin: "ภาคกลาง (สมุทรสาคร)", desc: "เครื่องถ้วยลายครามเขียนสี 5 สีด้วยมือ เผาหลายรอบและตัดเส้นด้วยทองคำบริสุทธิ์", img: "https://lh3.googleusercontent.com/aida/ALJJyrCM3fK9jCR-oNftSHLGVJ7vm0zdHlScnDzlmffB0Qlw8LBeK885j9rMnZswZMFQmlwzhehTslknRli5X5UGW5OLtHvFDZpuxK1ehyQY9srzKDgVG23IiClfpMV9ij51bCfxelJvLp-q_ih2_CH40UBZaKvySsqE6iLTBsgLuHlDlAAx2uqI25z1ekiZbL0iKE7MawTt5qBMOgBsX99j-xTA2Xnhc5seFrtnj0uBZfubNVRa2BjA0Whe4roK" },
+      { name: "ร่มกระดาษสาบ่อสร้างและเครื่องเงิน", region: "North", origin: "ภาคเหนือ (เชียงใหม่)", desc: "ร่มกระดาษสาเขียนลายพื้นเมือง งานแกะสลักไม้สัก และเครื่องเงินหัตถกรรมชนเผ่า", img: "https://lh3.googleusercontent.com/aida/ALJJyrCfu_3qNFdGeHUiQ65dPTT-fvaqQbBQul0qz6x_hrXpnq8z8i_zk8yYzRao-EbWrdK3nGPCT3SsQd5xlX3SRgFs0ghsG4CNkOg1UhwypbYtudf3gduNF_sapwKLjVzJBca0Z0BJkEiWLb_52RXJ7DKYgI5KXw_u15gepdTjU7oQizfvZO8-ZWsCvBBXMNOSetZJzpwFuG_Qh06rGTcMeQCNfe81AlLq7nO-T7pqu5qawC_FKorCkS0f3g" },
+      { name: "ลูกประคบสมุนไพรไทย", region: "Central", origin: "ภาคกลางและภาคเหนือ", desc: "ผ้าฝ้ายห่อสมุนไพรนึ่งร้อนจากตะไคร้ ขมิ้นชัน ไพล และพิมเสน ใช้ควบคู่กับการนวดแผนไทย", img: "https://lh3.googleusercontent.com/aida/ALJJyrC8X3ZlbqGeTC5sy-Yu-_Wa5vsJSmF-jZHWOAhypM6zVyDSk1-ZUrnIJaxAARoO-CNPsQSh6YjFcqWOfPa-ql7WgHcHl7h8No7UV5bzhKHrs2KlO9MPtKsu3BU0tWosRLDZSlK3Enoga12R_0tHQ1HzVvm5_X74y3V8NsKaYw35Bfj5-AUaKQYUlm32sYcgn5MvpItgQyb6oQBNgxD_Mrhav1WL6hV3hLzq8zjz41XYdw-yBGkxJvINANQipA" },
+      { name: "สินค้าหัตถกรรมชุมชน OTOP", region: "North", origin: "ทั่วประเทศ (หนึ่งตำบล หนึ่งผลิตภัณฑ์)", desc: "ภูมิปัญญาช่างฝีมือท้องถิ่น ตั้งแต่ผ้าทอแม่ฮ่องสอนไปจนถึงเครื่องจักสานย่านลิเภาภาคใต้", img: "https://lh3.googleusercontent.com/aida/ALJJyrBrqMrCpiIvCGGs5n3_jVfPYanj7h6wovia4ZCa9r_iwir9oHbsXp4mxXMgK_YLBbrf5BL9RH2zqPOMUjE5C43Wr_C_TCHKTTf_kPrB7lkSyWnMwvwGSYVeRgx7hXXW_mWiy2h06t9v0TP0Qe-yGP7m57nH9ZNuz3S4P8Q5lwo98h12uEvXMpst8kuUluhMLcWCkxIoU4sX1gNokhQvX2zo2IiiTh3cRiDZwYtfQZlWZtKcxYeODji_AKPp" },
+      { name: "ขนมไทยและของว่างพื้นบ้าน", region: "South", origin: "ภาคกลางและภาคใต้", desc: "ขนมมงคลและของว่างรสกลมกล่อม เช่น ขนมชั้น ทองม้วนกรอบ และเม็ดมะม่วงหิมพานต์เคลือบคาราเมล", img: "https://lh3.googleusercontent.com/aida/ALJJyrCKmQ1X4IAjw5mgptuXPdnoG7JA3UnltgH6ZX0C3dpqhMpQpNJQSvnPJhVW5vaQk2CEtkRbAGKL-t0a9xeFmmmKgjaJQIMulrNCbvdGFYiEpXMNpnt9BWKQOYZVAz1z06mM2OMeHzYQmIkOkmwViVJ8Mor4kcWBEjF-o_qEukv_s4LEMAm65rn2skEtXrNWuLLAe3PzSNEhMpRGqfV_P8WrDv6E9rNeG7cWED317WjbqLypBAp5paw3_B5O7iNodQY" }
+    ];
+
+    // 19 Tourist Destinations Data across 5 Regions
+    const DESTINATIONS = [
+      // Northern (4)
+      { id: "chiang-mai", name: "เชียงใหม่", region: "north", regionLabel: "ภาคเหนือ", location: "จังหวัดเชียงใหม่ • 18.78° N", desc: "ราชธานีเก่าแก่แห่งอาณาจักรล้านนา รายล้อมด้วยขุนเขา คูเมืองโบราณ และวัดวาอารามกว่า 300 แห่ง", fact: "สถาปนาในปี พ.ศ. 1839 โดยพญามังราย และเป็นที่ตั้งของวัดพระธาตุดอยสุเทพ", why: "สัมผัสตลาดนัดศิลปะ ชิมอาหารเหนือต้นตำรับ และเยี่ยมชมศูนย์อนุรักษ์ช้างอย่างยั่งยืน", img: "https://lh3.googleusercontent.com/aida/ALJJyrCfu_3qNFdGeHUiQ65dPTT-fvaqQbBQul0qz6x_hrXpnq8z8i_zk8yYzRao-EbWrdK3nGPCT3SsQd5xlX3SRgFs0ghsG4CNkOg1UhwypbYtudf3gduNF_sapwKLjVzJBca0Z0BJkEiWLb_52RXJ7DKYgI5KXw_u15gepdTjU7oQizfvZO8-ZWsCvBBXMNOSetZJzpwFuG_Qh06rGTcMeQCNfe81AlLq7nO-T7pqu5qawC_FKorCkS0f3g" },
+      { id: "chiang-rai", name: "เชียงราย", region: "north", regionLabel: "ภาคเหนือ", location: "จังหวัดเชียงราย • เหนือสุดแดนสยาม", desc: "เมืองสงบงามที่โดดเด่นด้วยสถาปัตยกรรมวัดร่วมสมัยและไร่ชาบนยอดดอยสูง", fact: "เป็นที่ตั้งของวัดร่องขุ่น (วัดสีขาว) และวัดร่องเสือเต้นอันวิจิตร", why: "ชมทัศนียภาพสามเหลี่ยมทองคำและจิบกาแฟอาราบิก้าจากไร่บนภูเขา", img: "https://lh3.googleusercontent.com/aida/ALJJyrCfu_3qNFdGeHUiQ65dPTT-fvaqQbBQul0qz6x_hrXpnq8z8i_zk8yYzRao-EbWrdK3nGPCT3SsQd5xlX3SRgFs0ghsG4CNkOg1UhwypbYtudf3gduNF_sapwKLjVzJBca0Z0BJkEiWLb_52RXJ7DKYgI5KXw_u15gepdTjU7oQizfvZO8-ZWsCvBBXMNOSetZJzpwFuG_Qh06rGTcMeQCNfe81AlLq7nO-T7pqu5qawC_FKorCkS0f3g" },
+      { id: "doi-inthanon", name: "ดอยอินทนนท์", region: "north", regionLabel: "ภาคเหนือ", location: "เชียงใหม่ • สูง 2,565 เมตร", desc: "หลังคาแห่งสยาม อุทยานแห่งชาติป่าเมฆหมอกที่ประดิษฐานพระมหาธาตุเจดีย์คู่", fact: "เป็นยอดเขาที่สูงที่สุดในประเทศไทย มีอากาศหนาวเย็นตลอดปี", why: "เดินเส้นทางศึกษาธรรมชาติอ่างกาและชมความยิ่งใหญ่ของน้ำตกวชิรธาร", img: "https://lh3.googleusercontent.com/aida/ALJJyrCfu_3qNFdGeHUiQ65dPTT-fvaqQbBQul0qz6x_hrXpnq8z8i_zk8yYzRao-EbWrdK3nGPCT3SsQd5xlX3SRgFs0ghsG4CNkOg1UhwypbYtudf3gduNF_sapwKLjVzJBca0Z0BJkEiWLb_52RXJ7DKYgI5KXw_u15gepdTjU7oQizfvZO8-ZWsCvBBXMNOSetZJzpwFuG_Qh06rGTcMeQCNfe81AlLq7nO-T7pqu5qawC_FKorCkS0f3g" },
+      { id: "pai", name: "ปาย", region: "north", regionLabel: "ภาคเหนือ", location: "จังหวัดแม่ฮ่องสอน", desc: "หุบเขาแสนสงบที่โอบล้อมด้วยธรรมชาติ น้ำพุร้อน และสะพานไม้ไผ่กลางทุ่งนา", fact: "ตั้งอยู่ท่ามกลางแนวผาหินดินเผาอันงดงามของกองแลน (ปายแคนยอน)", why: "แช่น้ำแร่ธรรมชาติท่ามกลางขุนเขาและชมพระอาทิตย์ตกยามเย็น", img: "https://lh3.googleusercontent.com/aida/ALJJyrCfu_3qNFdGeHUiQ65dPTT-fvaqQbBQul0qz6x_hrXpnq8z8i_zk8yYzRao-EbWrdK3nGPCT3SsQd5xlX3SRgFs0ghsG4CNkOg1UhwypbYtudf3gduNF_sapwKLjVzJBca0Z0BJkEiWLb_52RXJ7DKYgI5KXw_u15gepdTjU7oQizfvZO8-ZWsCvBBXMNOSetZJzpwFuG_Qh06rGTcMeQCNfe81AlLq7nO-T7pqu5qawC_FKorCkS0f3g" },
+
+      // Northeastern / Isan (3)
+      { id: "phanom-rung", name: "อุทยานประวัติศาสตร์พนมรุ้ง", region: "northeast", regionLabel: "ภาคตะวันออกเฉียงเหนือ (อีสาน)", location: "จังหวัดบุรีรัมย์", desc: "เทวสถานหินทรายศิลปะขอมโบราณสมัยพุทธศตวรรษที่ 15–18 บนยอดภูเขาไฟที่ดับสนิทแล้ว", fact: "ปีละ 4 ครั้ง แสงอาทิตย์จะสาดส่องตรงผ่านประตูทั้ง 15 บานของปราสาทอย่างน่าอัศจรรย์", why: "เดินชมสะพานนาคราชและลวดลายทับหลังนารายณ์บรรทมสินธุ์อันเลื่องชื่อ", img: "https://lh3.googleusercontent.com/aida/ALJJyrB1y5f08NWFZ9qaScv8Enm1qT4Ip6LGxM9cZpyLReKAwRMm0namY7NHm4UQnWrwaRkXi9MEUc1gk1AnjRl1zNdQg4pvo7UIfYUNYT17ouLkkHPvx9REpLmzrkxhAh_45FI9vpLsEJXbOF83vKmMvvYSCCQsfcrrN058A2Jyq8YHju-JdlqEm0QVj-vONzrpvRGyio5DHdgqZ2XTDGaJcCYODLc9cUzppdfa-ZBOsiNLCg5dhkqzVT0QJJVfbPgV" },
+      { id: "sam-phan-bok", name: "สามพันโบก", region: "northeast", regionLabel: "ภาคตะวันออกเฉียงเหนือ (อีสาน)", location: "อุบลราชธานี • แม่น้ำโขง", desc: "แกรนด์แคนยอนเมืองไทย แก่งหินทรายที่ถูกกระแสน้ำโขงกัดเซาะเป็นแอ่งเว้ากว่า 3,000 แอ่ง", fact: "ปรากฏให้เห็นเฉพาะในช่วงฤดูแล้ง (พ.ย.–พ.ค.) เมื่อระดับน้ำโขงลดลง", why: "เก็บภาพแสงแรกยามเช้าสะท้อนผืนน้ำในแอ่งหินรูปทรงแปลกตา", img: "https://lh3.googleusercontent.com/aida/ALJJyrB1y5f08NWFZ9qaScv8Enm1qT4Ip6LGxM9cZpyLReKAwRMm0namY7NHm4UQnWrwaRkXi9MEUc1gk1AnjRl1zNdQg4pvo7UIfYUNYT17ouLkkHPvx9REpLmzrkxhAh_45FI9vpLsEJXbOF83vKmMvvYSCCQsfcrrN058A2Jyq8YHju-JdlqEm0QVj-vONzrpvRGyio5DHdgqZ2XTDGaJcCYODLc9cUzppdfa-ZBOsiNLCg5dhkqzVT0QJJVfbPgV" },
+      { id: "mekong-viewpoints", name: "จุดชมวิวริมแม่น้ำโขง", region: "northeast", regionLabel: "ภาคตะวันออกเฉียงเหนือ (อีสาน)", location: "หนองคาย และ เชียงคาน", desc: "ทางเดินเลียบโขงอันเงียบสงบ มองเห็นทิวทัศน์ฝั่งประเทศลาวได้อย่างชัดเจน", fact: "เชียงคานยังคงอนุรักษ์เรือนไม้สักโบราณอายุกว่าร้อยปีเรียงรายริมน้ำ", why: "ปั่นจักรยานรับลมเช้าริมโขงและร่วมตักบาตรข้าวเหนียวตามวิถีพื้นถิ่น", img: "https://lh3.googleusercontent.com/aida/ALJJyrB1y5f08NWFZ9qaScv8Enm1qT4Ip6LGxM9cZpyLReKAwRMm0namY7NHm4UQnWrwaRkXi9MEUc1gk1AnjRl1zNdQg4pvo7UIfYUNYT17ouLkkHPvx9REpLmzrkxhAh_45FI9vpLsEJXbOF83vKmMvvYSCCQsfcrrN058A2Jyq8YHju-JdlqEm0QVj-vONzrpvRGyio5DHdgqZ2XTDGaJcCYODLc9cUzppdfa-ZBOsiNLCg5dhkqzVT0QJJVfbPgV" },
+
+      // Central (4)
+      { id: "bangkok", name: "กรุงเทพมหานคร", region: "central", regionLabel: "ภาคกลาง", location: "ลุ่มน้ำเจ้าพระยา • เมืองหลวง", desc: "มหานครที่ผสานพระบรมมหาราชวังอันวิจิตร วิถีชุมชนริมคลอง และสตรีทฟู้ดระดับมิชลินไว้ด้วยกัน", fact: "มีชื่อเต็มพิธีการที่ยาวที่สุดในโลกตามบันทึกสถิติโลก", why: "เยี่ยมชมวัดพระแก้ว วัดโพธิ์ วัดอรุณ และสัมผัสสีสันตลาดกลางคืน", img: "https://lh3.googleusercontent.com/aida/ALJJyrCCaNT919xxPxipFVi08Sqrt_5T0DnIgS2LuFMslLkjPsPnIxIJLUoqxkLTKQdd1mtsi95p2igGlkAoX-isOxKzzS52WwSTo63JeOW19jhXR8lBIxSln7gAdg_OzfTJJZoqJolyzyA84HR9faxvpJPrcUfL2wZxLXxbO-qicI6XbJ_xDalEmne6-uQe0047lit_jnO8GHkHMFz4DQH7gsp-Hhpe5lquE0oSzTGOzxwkhAzSBsIWHD1L-fHTWN8" },
+      { id: "ayutthaya", name: "อุทยานประวัติศาสตร์พระนครศรีอยุธยา", region: "central", regionLabel: "ภาคกลาง", location: "จังหวัดพระนครศรีอยุธยา", desc: "เมืองเกาะมรดกโลก UNESCO ที่โดดเด่นด้วยพระปรางค์อิฐแดงและโบราณสถานริมแม่น้ำ", fact: "เคยเป็นราชธานีอันรุ่งเรืองของไทยยาวนานถึง 417 ปี (พ.ศ. 1893–2310)", why: "ปั่นจักรยานชมวัดโบราณและสักการะเศียรพระพุทธรูปในรากโพธิ์วัดมหาธาตุ", img: "https://lh3.googleusercontent.com/aida/ALJJyrBAjwYx76X-7brqnJyw0ffilYN_vNPpkZXpLaoMR64t--oktfMEpFJEtQUOvbkAUp7FJTBUewlO-oSpTLRWabiaBO6F7ipiDkhUUuqBNU5R3_rOkeTT-veM05yD6E6pq0kwX3gpm3iPIqK9LZrhZ9ZUNixjD8p9mWnwdJlOJthKO1x7nzGLS1FbBqUP3T4rXCJSq6Kn5_o-b0ZDF5Db9BxqVuDJZ_hC1ZCBOGwNscipjjXjsUbL_q7M" },
+      { id: "damnoen-saduak", name: "ตลาดน้ำดำเนินสะดวก", region: "central", regionLabel: "ภาคกลาง", location: "จังหวัดราชบุรี", desc: "คลองสายประวัติศาสตร์ที่คึกคักไปด้วยเรือพายไม้บรรทุกผลไม้เมืองร้อนและอาหารพื้นบ้าน", fact: "คลองดำเนินสะดวกยาว 32 กม. ขุดขึ้นในปี พ.ศ. 2409 ในรัชกาลที่ 4", why: "ลิ้มรสก๋วยเตี๋ยวเรือและไอศกรีมกะทิสดจากเรือพายของชาวบ้าน", img: "https://lh3.googleusercontent.com/aida/ALJJyrBAjwYx76X-7brqnJyw0ffilYN_vNPpkZXpLaoMR64t--oktfMEpFJEtQUOvbkAUp7FJTBUewlO-oSpTLRWabiaBO6F7ipiDkhUUuqBNU5R3_rOkeTT-veM05yD6E6pq0kwX3gpm3iPIqK9LZrhZ9ZUNixjD8p9mWnwdJlOJthKO1x7nzGLS1FbBqUP3T4rXCJSq6Kn5_o-b0ZDF5Db9BxqVuDJZ_hC1ZCBOGwNscipjjXjsUbL_q7M" },
+      { id: "kanchanaburi", name: "กาญจนบุรี", region: "central", regionLabel: "ภาคกลาง", location: "ภาคกลางฝั่งตะวันตก", desc: "จังหวัดแห่งขุนเขาและสายน้ำ ที่ตั้งของน้ำตกเอราวัณ 7 ชั้นสีมรกตและประวัติศาสตร์สงครามโลก", fact: "เป็นที่ตั้งของสะพานข้ามแม่น้ำแควและเส้นทางรถไฟสายมรณะ", why: "ลงเล่นน้ำในแอ่งหินปูนสีฟ้าใสและพักผ่อนบนแพลอยน้ำริมแม่น้ำแคว", img: "https://lh3.googleusercontent.com/aida/ALJJyrBAjwYx76X-7brqnJyw0ffilYN_vNPpkZXpLaoMR64t--oktfMEpFJEtQUOvbkAUp7FJTBUewlO-oSpTLRWabiaBO6F7ipiDkhUUuqBNU5R3_rOkeTT-veM05yD6E6pq0kwX3gpm3iPIqK9LZrhZ9ZUNixjD8p9mWnwdJlOJthKO1x7nzGLS1FbBqUP3T4rXCJSq6Kn5_o-b0ZDF5Db9BxqVuDJZ_hC1ZCBOGwNscipjjXjsUbL_q7M" },
+
+      // Eastern (3)
+      { id: "pattaya", name: "พัทยา", region: "east", regionLabel: "ภาคตะวันออก", location: "จังหวัดชลบุรี • อ่าวไทย", desc: "เมืองท่องเที่ยวชายทะเลที่มีชีวิตชีวา พร้อมเกาะล้านและปราสาทสัจธรรมสถาปัตยกรรมไม้แกะสลัก", fact: "ปราสาทสัจธรรมมีความสูง 105 เมตร สร้างด้วยไม้ทั้งหลังโดยไม่ใช้ตะปูเหล็ก", why: "สนุกกับการล่องเรือเที่ยวเกาะและลิ้มลองอาหารทะเลสดริมชายหาด", img: "https://lh3.googleusercontent.com/aida/ALJJyrATteKbdSfMg_fbfZxyG9GAETs7pDmskPS1Jz0uNCdBeEpZrzYAAwhBP7uYYoqHW5NNPUgcE-hH0SFlwYL9Cjesif0e6_cVMahjARi4hIjV-OvS4oOTe2CaCwzpQAQK7_M8nwiOqhowzAICcXa0F1Rr7hx2LQ1PNfdnDtyUnSI2QPLn1lwB3SwDScxVlnh3WRJ7RVrrxWiv-6mgVRWJX1tMlfBBkrVDLDOeS3-izqXQRQkc0sudWk8s" },
+      { id: "koh-samet", name: "เกาะเสม็ด", region: "east", regionLabel: "ภาคตะวันออก", location: "จังหวัดระยอง • อุทยานแห่งชาติ", desc: "เกาะสวรรค์ที่ขึ้นชื่อเรื่องหาดทรายขาวละเอียดดุจแก้วและอ่าวทะเลสีฟ้าใสสงบ", fact: "เป็นเกาะที่มีปริมาณฝนตกน้อยและแดดจ้าตลอดปีมากที่สุดแห่งหนึ่งของไทย", why: "พักผ่อนริมทะเลได้อย่างสะดวก ใช้เวลาเดินทางจากกรุงเทพฯ เพียง 3 ชั่วโมง", img: "https://lh3.googleusercontent.com/aida/ALJJyrATteKbdSfMg_fbfZxyG9GAETs7pDmskPS1Jz0uNCdBeEpZrzYAAwhBP7uYYoqHW5NNPUgcE-hH0SFlwYL9Cjesif0e6_cVMahjARi4hIjV-OvS4oOTe2CaCwzpQAQK7_M8nwiOqhowzAICcXa0F1Rr7hx2LQ1PNfdnDtyUnSI2QPLn1lwB3SwDScxVlnh3WRJ7RVrrxWiv-6mgVRWJX1tMlfBBkrVDLDOeS3-izqXQRQkc0sudWk8s" },
+      { id: "koh-chang", name: "เกาะช้าง", region: "east", regionLabel: "ภาคตะวันออก", location: "จังหวัดตราด • หมู่เกาะช้าง", desc: "เกาะใหญ่อันดับสามของไทย ปกคลุมด้วยป่าดิบชื้นอันอุดมสมบูรณ์ น้ำตก และอ่าวอันเงียบสงบ", fact: "พื้นที่กว่า 70% ของเกาะได้รับการอนุรักษ์เป็นอุทยานแห่งชาติ", why: "พายเรือคายัคชมป่าชายเลน ดำน้ำดูปะการัง และเดินป่าชมน้ำตก", img: "https://lh3.googleusercontent.com/aida/ALJJyrATteKbdSfMg_fbfZxyG9GAETs7pDmskPS1Jz0uNCdBeEpZrzYAAwhBP7uYYoqHW5NNPUgcE-hH0SFlwYL9Cjesif0e6_cVMahjARi4hIjV-OvS4oOTe2CaCwzpQAQK7_M8nwiOqhowzAICcXa0F1Rr7hx2LQ1PNfdnDtyUnSI2QPLn1lwB3SwDScxVlnh3WRJ7RVrrxWiv-6mgVRWJX1tMlfBBkrVDLDOeS3-izqXQRQkc0sudWk8s" },
+
+      // Southern (5)
+      { id: "phuket", name: "ภูเก็ต", region: "south", regionLabel: "ภาคใต้", location: "ทะเลอันดามัน • เกาะใหญ่ที่สุด", desc: "เกาะไข่มุกอันดามันที่ผสานตึกเก่าสไตล์ชิโน-โปรตุกีสสีพาสเทลเข้ากับชายหาดระดับโลก", fact: "ได้รับการยกย่องจาก UNESCO ให้เป็นเมืองสร้างสรรค์ด้านวิทยาการอาหาร", why: "เดินเล่นย่านเมืองเก่าถนนถลางและล่องเรือชมความงามทะเลอันดามัน", img: "https://lh3.googleusercontent.com/aida/ALJJyrBBVUUD93VMzCZFytEzXLEuIiaFdghl5CGyXzumHERrJiQeneY7PfkJH_mJiuyjMspeXCN2VrCjFxh_KK6OLW1ezacR7wEZnXN1BEnj5YIkbNaSTCzqZXPWfx-nnAOP9rUzTGg-t_lJOXwWpyCxbKw7Pq85LRfzf_Gs0NX9skbLd4O7_SnVcoCiCq6nojdadTIBvYVQ1e1UkiQmyl8N_nmGgGfV6UCpzYUSrLqr0e44PNkP_-Bk3Uw" },
+      { id: "krabi", name: "กระบี่", region: "south", regionLabel: "ภาคใต้", location: "ชายฝั่งทะเลอันดามัน", desc: "แนวชายฝั่งผาหินปูนสูงชัน หาดไร่เลย์ และสระมรกตน้ำใสกลางป่าธรรมชาติ", fact: "หาดไร่เลย์ต้องเดินทางเข้าถึงทางเรือเท่านั้นเพราะถูกโอบล้อมด้วยผาหินปูน", why: "ปีนผาระดับโลก พายคายัค และชมพระอาทิตย์ตกที่อ่าวนาง", img: "https://lh3.googleusercontent.com/aida/ALJJyrBBVUUD93VMzCZFytEzXLEuIiaFdghl5CGyXzumHERrJiQeneY7PfkJH_mJiuyjMspeXCN2VrCjFxh_KK6OLW1ezacR7wEZnXN1BEnj5YIkbNaSTCzqZXPWfx-nnAOP9rUzTGg-t_lJOXwWpyCxbKw7Pq85LRfzf_Gs0NX9skbLd4O7_SnVcoCiCq6nojdadTIBvYVQ1e1UkiQmyl8N_nmGgGfV6UCpzYUSrLqr0e44PNkP_-Bk3Uw" },
+      { id: "koh-samui", name: "เกาะสมุย", region: "south", regionLabel: "ภาคใต้", location: "สุราษฎร์ธานี • อ่าวไทย", desc: "เกาะมะพร้าวแสนร่มรื่น โดดเด่นด้วยวัดพระใหญ่ น้ำตก และรีสอร์ทเพื่อสุขภาพระดับสากล", fact: "รายล้อมด้วยหมู่เกาะอ่างทอง 42 เกาะในเขตอุทยานแห่งชาติทางทะเล", why: "เพลิดเพลินกับน้ำทะเลอ่าวไทยอันเงียบสงบและอาหารทะเลสดใหม่", img: "https://lh3.googleusercontent.com/aida/ALJJyrATteKbdSfMg_fbfZxyG9GAETs7pDmskPS1Jz0uNCdBeEpZrzYAAwhBP7uYYoqHW5NNPUgcE-hH0SFlwYL9Cjesif0e6_cVMahjARi4hIjV-OvS4oOTe2CaCwzpQAQK7_M8nwiOqhowzAICcXa0F1Rr7hx2LQ1PNfdnDtyUnSI2QPLn1lwB3SwDScxVlnh3WRJ7RVrrxWiv-6mgVRWJX1tMlfBBkrVDLDOeS3-izqXQRQkc0sudWk8s" },
+      { id: "phi-phi", name: "หมู่เกาะพีพี", region: "south", regionLabel: "ภาคใต้", location: "จังหวัดกระบี่ • ทะเลอันดามัน", desc: "หมู่เกาะแฝดอันโด่งดังระดับโลก เจ้าของอ่าวมาหยาและแนวปะการังน้ำใสราวกระจก", fact: "โอบล้อมด้วยหน้าผาหินปูนสูงชันกว่า 100 เมตร", why: "ดำน้ำตื้นชมฝูงปลาและเดินขึ้นจุดชมวิวเกาะพีพีดอน", img: "https://lh3.googleusercontent.com/aida/ALJJyrBBVUUD93VMzCZFytEzXLEuIiaFdghl5CGyXzumHERrJiQeneY7PfkJH_mJiuyjMspeXCN2VrCjFxh_KK6OLW1ezacR7wEZnXN1BEnj5YIkbNaSTCzqZXPWfx-nnAOP9rUzTGg-t_lJOXwWpyCxbKw7Pq85LRfzf_Gs0NX9skbLd4O7_SnVcoCiCq6nojdadTIBvYVQ1e1UkiQmyl8N_nmGgGfV6UCpzYUSrLqr0e44PNkP_-Bk3Uw" },
+      { id: "phang-nga", name: "อ่าวพังงา", region: "south", regionLabel: "ภาคใต้", location: "อุทยานแห่งชาติอ่าวพังงา", desc: "ทิวทัศน์มหัศจรรย์ของเกาะหินปูนกว่า 40 เกาะที่ตั้งตระหง่านกลางผืนน้ำสีมรกต", fact: "เป็นที่ตั้งของเขาตาปู (เกาะเจมส์บอนด์) และหมู่บ้านกลางน้ำเกาะปันหยี", why: "พายเรือแคนูลอดถ้ำทะเลเข้าสู่ห้องโถงธรรมชาติ (ห้อง) กลางเกาะ", img: "https://lh3.googleusercontent.com/aida/ALJJyrBBVUUD93VMzCZFytEzXLEuIiaFdghl5CGyXzumHERrJiQeneY7PfkJH_mJiuyjMspeXCN2VrCjFxh_KK6OLW1ezacR7wEZnXN1BEnj5YIkbNaSTCzqZXPWfx-nnAOP9rUzTGg-t_lJOXwWpyCxbKw7Pq85LRfzf_Gs0NX9skbLd4O7_SnVcoCiCq6nojdadTIBvYVQ1e1UkiQmyl8N_nmGgGfV6UCpzYUSrLqr0e44PNkP_-Bk3Uw" }
+    ];
+
+    let activeRegion = 'all';
+    let activeProdFilter = 'all';
+    let searchQuery = '';
+
+    function selectEra(key) {
+      const e = ERAS[key];
+      if (!e) return;
+      document.getElementById('era-image').src = e.img;
+      document.getElementById('era-period').textContent = e.period;
+      document.getElementById('era-capital').textContent = e.capital;
+      document.getElementById('era-title').textContent = e.title;
+      document.getElementById('era-desc').textContent = e.desc;
+      document.getElementById('era-milestone').textContent = e.milestone;
+      document.getElementById('era-legacy').textContent = e.legacy;
+
+      document.querySelectorAll('[data-era-btn]').forEach(btn => {
+        const isSel = btn.getAttribute('data-era-btn') === key;
+        btn.setAttribute('aria-selected', isSel ? 'true' : 'false');
+        btn.className = isSel
+          ? 'text-left p-gutter-md rounded border border-light-primary bg-light-primary text-light-on-primary transition-colors'
+          : 'text-left p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface hover:border-light-primary transition-colors';
+      });
+    }
+
+    function selectCultureTab(tab) {
+      document.querySelectorAll('[data-culture-panel]').forEach(p => {
+        p.classList.toggle('hidden', p.getAttribute('data-culture-panel') !== tab);
+      });
+      document.querySelectorAll('[data-culture-btn]').forEach(btn => {
+        const isSel = btn.getAttribute('data-culture-btn') === tab;
+        btn.setAttribute('aria-selected', isSel ? 'true' : 'false');
+        btn.className = isSel
+          ? 'inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-secondary text-light-on-secondary font-body transition-colors'
+          : 'inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:border-light-primary font-body transition-colors';
+      });
+    }
+
+    function renderProducts() {
+      const grid = document.getElementById('products-grid');
+      const filtered = PRODUCTS.filter(p => {
+        const matchReg = activeProdFilter === 'all' || p.region === activeProdFilter;
+        const matchQ = !searchQuery || (p.name + ' ' + p.origin + ' ' + p.desc).toLowerCase().includes(searchQuery);
+        return matchReg && matchQ;
+      });
+
+      if (!filtered.length) {
+        grid.innerHTML = '<div class="col-span-full p-gutter-xl text-center bg-light-surface-container-low border border-light-outline-variant rounded"><p class="font-body text-body-md text-light-on-surface-variant">ไม่พบสินค้าไทยที่ตรงกับตัวกรองของคุณ</p></div>';
+        return;
+      }
+
+      grid.innerHTML = filtered.map(p => `
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-low border border-light-outline-variant rounded-md overflow-hidden flex flex-col">
+          <img src="${p.img}" alt="${p.name}" class="w-full h-48 object-cover">
+          <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+            <span data-design-text-token="label-md" class="font-label text-label-sm text-light-secondary uppercase">${p.origin}</span>
+            <h3 data-design-text-token="title-lg" class="font-headline text-headline-sm text-light-primary">${p.name}</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-sm text-light-on-surface-variant">${p.desc}</p>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function filterProducts(reg) {
+      activeProdFilter = reg;
+      document.querySelectorAll('[data-prod-filter]').forEach(btn => {
+        const isSel = btn.getAttribute('data-prod-filter') === reg;
+        btn.className = isSel
+          ? 'px-gutter-md py-2 rounded font-label text-label-md bg-light-primary text-light-on-primary transition-colors'
+          : 'px-gutter-md py-2 rounded font-label text-label-md bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:border-light-primary transition-colors';
+      });
+      renderProducts();
+    }
+
+    function renderDestinations() {
+      const grid = document.getElementById('destinations-grid');
+      const filtered = DESTINATIONS.filter(d => {
+        const matchReg = activeRegion === 'all' || d.region === activeRegion;
+        const matchQ = !searchQuery || (d.name + ' ' + d.regionLabel + ' ' + d.desc + ' ' + d.location).toLowerCase().includes(searchQuery);
+        return matchReg && matchQ;
+      });
+
+      document.getElementById('search-count').textContent = `แสดง ${filtered.length} สถานที่`;
+
+      if (!filtered.length) {
+        grid.innerHTML = '<div class="col-span-full p-gutter-xl text-center bg-light-surface-container-lowest border border-light-outline-variant rounded"><p class="font-body text-body-md text-light-on-surface-variant">ไม่พบสถานที่ที่ตรงกับการค้นหา ลองค้นหา "เชียงใหม่", "กรุงเทพ" หรือ "ภูเก็ต"</p></div>';
+        return;
+      }
+
+      grid.innerHTML = filtered.map(d => `
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between">
+          <div>
+            <img src="${d.img}" alt="${d.name}" class="w-full h-44 object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-sm text-light-secondary uppercase">${d.regionLabel}</span>
+              <h3 data-design-text-token="title-lg" class="font-headline text-headline-sm text-light-primary">${d.name}</h3>
+              <p class="font-label text-label-sm text-light-on-surface-variant">${d.location}</p>
+              <p data-design-text-token="body-md" class="font-body text-body-sm text-light-on-surface-variant">${d.desc}</p>
+            </div>
+          </div>
+          <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+            <span class="font-label text-label-sm text-light-on-surface-variant">ข้อมูลและคู่มือ</span>
+            <button type="button" onclick="openModal('${d.id}')" class="inline-flex items-center gap-1 font-body text-label-lg text-light-primary hover:text-light-secondary transition-colors">
+              <span data-design-text-token="label-lg">ดูรายละเอียด</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </button>
+          </footer>
+        </article>
+      `).join('');
+    }
+
+    function selectRegion(reg) {
+      activeRegion = reg;
+      document.querySelectorAll('[data-region-btn]').forEach(btn => {
+        const isSel = btn.getAttribute('data-region-btn') === reg;
+        btn.className = isSel
+          ? 'w-full text-left px-3 py-2 rounded font-label text-label-md bg-light-primary text-light-on-primary transition-colors'
+          : 'w-full text-left px-3 py-2 rounded font-label text-label-md bg-light-surface-container-low text-light-on-surface hover:bg-light-primary hover:text-light-on-primary transition-colors';
+      });
+      ['north', 'northeast', 'central', 'east', 'south'].forEach(r => {
+        const el = document.getElementById('map-' + r);
+        if (!el) return;
+        const isActive = reg === 'all' || reg === r;
+        el.setAttribute('class', isActive
+          ? 'cursor-pointer fill-light-primary stroke-light-surface-container-lowest stroke-2 transition-colors hover:fill-light-secondary'
+          : 'cursor-pointer fill-light-surface-container-highest stroke-light-surface-container-lowest stroke-2 transition-colors hover:fill-light-secondary');
+      });
+      renderDestinations();
+    }
+
+    function handleSearch(val) {
+      searchQuery = val.trim().toLowerCase();
+      renderDestinations();
+      renderProducts();
+    }
+
+    function openModal(id) {
+      const d = DESTINATIONS.find(x => x.id === id);
+      if (!d) return;
+      document.getElementById('modal-img').src = d.img;
+      document.getElementById('modal-img').alt = d.name;
+      document.getElementById('modal-region').textContent = `${d.regionLabel} • ${d.location}`;
+      document.getElementById('modal-title').textContent = d.name;
+      document.getElementById('modal-desc').textContent = d.desc;
+      document.getElementById('modal-fact').textContent = d.fact;
+      document.getElementById('modal-why').textContent = d.why;
+      document.getElementById('dest-modal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('dest-modal').classList.add('hidden');
+    }
+
+    function openGallery(src, caption) {
+      document.getElementById('gallery-img').src = src;
+      document.getElementById('gallery-img').alt = caption;
+      document.getElementById('gallery-caption').textContent = caption;
+      document.getElementById('gallery-modal').classList.remove('hidden');
+    }
+
+    function closeGallery() {
+      document.getElementById('gallery-modal').classList.add('hidden');
+    }
+
+    function toggleMobileMenu() {
+      const m = document.getElementById('mobile-menu');
+      const b = document.getElementById('mobile-menu-btn');
+      const isHidden = m.classList.toggle('hidden');
+      b.setAttribute('aria-expanded', isHidden ? 'false' : 'true');
+    }
+
+    // Bilingual English / Thai Dictionary
+    const I18N = {
+      en: {
+        brandTitle: "Discover Thailand",
+        brandSub: "Land of Smiles",
+        navHistory: "History",
+        navCulture: "Culture",
+        navProducts: "Products",
+        navDestinations: "Destinations",
+        navFood: "Thai Food",
+        navAbout: "About",
+        navSearch: "Search",
+        heroBadge: "KINGDOM OF THAILAND • 13.7563° N, 100.5018° E",
+        heroTitle: "Discover Thailand – The Land of Smiles",
+        heroIntro: "Where gilded royal spires meet mist-shrouded northern peaks, ancient Khmer sanctuaries, and emerald Andaman bays. Explore eight centuries of living heritage, regional craftsmanship, and celebrated cuisine in one curated guide.",
+        heroCta: "Explore Thailand",
+        heroSecondaryCta: "Read Kingdom Timeline",
+        secHistoryTag: "01 / HISTORICAL CHRONICLE",
+        secHistoryTitle: "History of Thailand: From Ancient Kingdoms to Modern Nation",
+        secCultureTag: "02 / LIVING HERITAGE",
+        secCultureTitle: "Thai Culture, Language & Sacred Traditions",
+        secProductsTag: "03 / REGIONAL CRAFTS & OTOP",
+        secProductsTitle: "Famous Thai Products & Local Specialties",
+        secDestTag: "04 / FIVE-REGION ATLAS",
+        secDestTitle: "Tourist Attractions Across Five Regions",
+        secFoodTag: "05 / CULINARY HERITAGE",
+        secFoodTitle: "Iconic Thai Cuisine: Balance of Five Flavors",
+        secAboutTag: "07 / COUNTRY SPECIFICATION",
+        secAboutTitle: "About Thailand"
+      },
+      th: {
+        brandTitle: "ค้นพบประเทศไทย",
+        brandSub: "สยามเมืองยิ้ม",
+        navHistory: "ประวัติศาสตร์",
+        navCulture: "วัฒนธรรม",
+        navProducts: "สินค้าไทย",
+        navDestinations: "สถานที่ท่องเที่ยว",
+        navFood: "อาหารไทย",
+        navAbout: "ข้อมูลประเทศ",
+        navSearch: "ค้นหา",
+        heroBadge: "ราชอาณาจักรไทย • 13.7563° N, 100.5018° E",
+        heroTitle: "ค้นพบประเทศไทย – ดินแดนแห่งรอยยิ้ม",
+        heroIntro: "ดินแดนที่ยอดเจดีย์สีทองบรรจบกับขุนเขาแห่งล้านนา ปราสาทหินโบราณ และทะเลอันดามันสีมรกต สำรวจประวัติศาสตร์ 800 ปี ศิลปหัตถกรรม และอาหารไทยเลื่องชื่อในคู่มือเดียว",
+        heroCta: "สำรวจประเทศไทย",
+        heroSecondaryCta: "อ่านไทม์ไลน์ประวัติศาสตร์",
+        secHistoryTag: "01 / พงศาวดารไทย",
+        secHistoryTitle: "ประวัติศาสตร์ไทย: จากอาณาจักรโบราณสู่ชาติสมัยใหม่",
+        secCultureTag: "02 / มรดกทางวัฒนธรรม",
+        secCultureTitle: "วัฒนธรรม ภาษา และประเพณีอันงดงามของไทย",
+        secProductsTag: "03 / หัตถกรรมและสินค้า OTOP",
+        secProductsTitle: "สินค้าขึ้นชื่อและเอกลักษณ์ท้องถิ่นไทย",
+        secDestTag: "04 / แผนที่ท่องเที่ยว 5 ภูมิภาค",
+        secDestTitle: "สถานที่ท่องเที่ยวยอดนิยมทั่ว 5 ภูมิภาค",
+        secFoodTag: "05 / มรดกอาหารไทย",
+        secFoodTitle: "อาหารไทยยอดนิยม: ความสมดุลแห่ง 5 รสชาติ",
+        secAboutTag: "07 / ข้อมูลจำเพาะประเทศไทย",
+        secAboutTitle: "เกี่ยวกับประเทศไทย"
+      }
+    };
+
+    function setLanguage(lang) {
+      document.documentElement.setAttribute('lang', lang);
+      const dict = I18N[lang] || I18N.en;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.textContent = dict[key];
+      });
+      const enBtn = document.getElementById('lang-en');
+      const thBtn = document.getElementById('lang-th');
+      if (lang === 'en') {
+        enBtn.className = 'px-gutter-sm py-1.5 font-label text-label-md bg-light-primary text-light-on-primary transition-colors';
+        thBtn.className = 'px-gutter-sm py-1.5 font-label text-label-md bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low transition-colors';
+      } else {
+        thBtn.className = 'px-gutter-sm py-1.5 font-label text-label-md bg-light-primary text-light-on-primary transition-colors';
+        enBtn.className = 'px-gutter-sm py-1.5 font-label text-label-md bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low transition-colors';
+      }
+    }
+
+    // Initialize interactive sections on load
+    setLanguage('th');
+    renderProducts();
+    renderDestinations();
+  </script>
+
+
+</body></html>
